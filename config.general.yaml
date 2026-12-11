@@ -30,12 +30,12 @@ scraper:
     - {key: Tecnologia,      path: category-1/tecnologia,               group: Tecnologia, max_pages: 40}
     - {key: Electrohogar,    path: category-1/electrohogar,             group: Electro,    max_pages: 40}
     - {key: Juguetes,        path: category-1/juguetes-y-juegos,        group: Juguetes,   max_pages: 40}
-    - {key: ModaMujer,       path: category-1/moda-mujer,               group: Moda,       max_pages: 40}
-    - {key: ModaHombre,      path: category-1/moda-hombre,              group: Moda,       max_pages: 40}
-    - {key: ModaInfantil,    path: category-1/moda-infantil,            group: Moda,       max_pages: 40}
+    # Plaza Vea separó "Moda" en Vestuario y Calzado (dic-2026): las rutas moda-*/zapat* ya no devuelven nada.
+    - {key: ModaMujer,       path: category-1/vestuario/category-2/ropa-mujer,  group: Moda, max_pages: 40}
+    - {key: ModaHombre,      path: category-1/vestuario/category-2/ropa-hombre, group: Moda, max_pages: 40}
+    - {key: ModaInfantil,    path: category-1/vestuario/category-2/ropa-nino/category-2/ropa-nina/category-2/ropa-bebe-nina/category-2/ropa-bebe-nino, group: Moda, max_pages: 40}
     - {key: Accesorios,      path: category-1/accesorios,               group: Moda,       max_pages: 40}
-    - {key: Zapatillas,      path: category-1/zapatillas,               group: Moda}
-    - {key: Zapatos,         path: category-1/zapatos,                  group: Moda}
+    - {key: Calzado,         path: category-1/calzado,                  group: Moda,       max_pages: 40}
     - {key: Deportes,        path: category-1/deportes,                 group: Deportes}
     - {key: Belleza,         path: category-1/belleza,                  group: Belleza}
     - {key: Decohogar,       path: category-1/decohogar,                group: Hogar,      max_pages: 40}
