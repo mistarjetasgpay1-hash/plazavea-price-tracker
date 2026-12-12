@@ -1,0 +1,5362 @@
+{
+ "version": 2,
+ "updated_at": "2026-12-12T04:07:29+00:00",
+ "meta": {
+  "scraper": {
+   "cursors": {
+    "BebeInfantil": 4,
+    "Electrohogar": 4,
+    "Juguetes": 7,
+    "ModaMujer": 7,
+    "ModaHombre": 4,
+    "ModaInfantil": 7,
+    "Accesorios": 4,
+    "Zapatillas": 4,
+    "Zapatos": 4,
+    "Decohogar": 4,
+    "Dormitorio": 7,
+    "Muebles": 4,
+    "Abarrotes": 33,
+    "LacteosHuevos": 12,
+    "Desayunos": 7,
+    "Limpieza": 27,
+    "CuidadoPersonal": 9,
+    "PanalesToallitas": 5,
+    "AseoBebe": 6
+   }
+  },
+  "failure_streak": 0,
+  "failure_alerted": false,
+  "category_streaks": {},
+  "category_alerted": []
+ },
+ "entries": {
+  "plazavea:100009101": {
+   "price": 6.9,
+   "discount": 18.82,
+   "first_seen": "2026-12-10T01:26:27+00:00",
+   "notified_at": "2026-12-10T01:26:27+00:00",
+   "best_price": 6.9
+  },
+  "plazavea:100012822": {
+   "price": 15.6,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 15.6
+  },
+  "plazavea:100120520": {
+   "price": 7.4,
+   "discount": 16.85,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 7.4
+  },
+  "plazavea:100120673": {
+   "price": 16.9,
+   "discount": 19.14,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 16.9
+  },
+  "plazavea:100121349": {
+   "price": 84.0,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 84.0
+  },
+  "plazavea:100129135": {
+   "price": 8.1,
+   "discount": 20.59,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 8.1
+  },
+  "plazavea:100135403": {
+   "price": 8.7,
+   "discount": 30.4,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 8.7
+  },
+  "plazavea:100135404": {
+   "price": 5.5,
+   "discount": 30.38,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 5.5
+  },
+  "plazavea:100135406": {
+   "price": 6.9,
+   "discount": 30.3,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 6.9
+  },
+  "plazavea:100135410": {
+   "price": 3.8,
+   "discount": 30.91,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 3.8
+  },
+  "plazavea:100135424": {
+   "price": 10.6,
+   "discount": 15.2,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 10.6
+  },
+  "plazavea:100135427": {
+   "price": 10.6,
+   "discount": 15.2,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 10.6
+  },
+  "plazavea:100135428": {
+   "price": 10.6,
+   "discount": 15.2,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 10.6
+  },
+  "plazavea:100137603": {
+   "price": 16.6,
+   "discount": 16.58,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 16.6
+  },
+  "plazavea:100137604": {
+   "price": 14.5,
+   "discount": 18.99,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 14.5
+  },
+  "plazavea:100138032": {
+   "price": 40.9,
+   "discount": 38.86,
+   "first_seen": "2026-12-11T08:00:19+00:00",
+   "notified_at": "2026-12-11T08:00:19+00:00",
+   "best_price": 40.9
+  },
+  "plazavea:100138320": {
+   "price": 36.9,
+   "discount": 24.69,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 36.9
+  },
+  "plazavea:100143912": {
+   "price": 12.2,
+   "discount": 30.29,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 12.2
+  },
+  "plazavea:100144025": {
+   "price": 21.9,
+   "discount": 24.22,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 21.9
+  },
+  "plazavea:100151814": {
+   "price": 22.9,
+   "discount": 23.41,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:100151822": {
+   "price": 22.9,
+   "discount": 23.41,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:100159333": {
+   "price": 23.5,
+   "discount": 26.33,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 23.5
+  },
+  "plazavea:100159334": {
+   "price": 23.5,
+   "discount": 26.33,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 23.5
+  },
+  "plazavea:100159336": {
+   "price": 23.5,
+   "discount": 26.33,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 23.5
+  },
+  "plazavea:100159380": {
+   "price": 3.8,
+   "discount": 15.56,
+   "first_seen": "2026-12-10T22:26:32+00:00",
+   "notified_at": "2026-12-10T22:26:32+00:00",
+   "best_price": 3.8
+  },
+  "plazavea:100167220": {
+   "price": 5.7,
+   "discount": 30.49,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 5.7
+  },
+  "plazavea:100169267": {
+   "price": 14.6,
+   "discount": 22.71,
+   "first_seen": "2026-12-10T15:59:35+00:00",
+   "notified_at": "2026-12-10T15:59:35+00:00",
+   "best_price": 14.6
+  },
+  "plazavea:100169857": {
+   "price": 16.9,
+   "discount": 15.08,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 16.9
+  },
+  "plazavea:100169858": {
+   "price": 16.9,
+   "discount": 15.08,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 16.9
+  },
+  "plazavea:100179943": {
+   "price": 10.6,
+   "discount": 23.13,
+   "first_seen": "2026-12-10T15:59:35+00:00",
+   "notified_at": "2026-12-10T15:59:35+00:00",
+   "best_price": 10.6
+  },
+  "plazavea:100180096": {
+   "price": 36.9,
+   "discount": 24.69,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 36.9
+  },
+  "plazavea:100193193": {
+   "price": 3.9,
+   "discount": 18.75,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:100200902": {
+   "price": 11.59,
+   "discount": 25.23,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 11.59
+  },
+  "plazavea:100200904": {
+   "price": 10.99,
+   "discount": 29.1,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 10.99
+  },
+  "plazavea:100200905": {
+   "price": 11.9,
+   "discount": 23.23,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 11.9
+  },
+  "plazavea:100213266": {
+   "price": 19.6,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:18:07+00:00",
+   "notified_at": "2026-12-11T23:18:07+00:00",
+   "best_price": 19.6
+  },
+  "plazavea:100213279": {
+   "price": 20.5,
+   "discount": 16.33,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 20.5
+  },
+  "plazavea:100213283": {
+   "price": 16.4,
+   "discount": 17.59,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 16.4
+  },
+  "plazavea:100283597": {
+   "price": 7.9,
+   "discount": 46.98,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:100330084": {
+   "price": 7.9,
+   "discount": 20.2,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:100371245": {
+   "price": 16.5,
+   "discount": 22.1,
+   "first_seen": "2026-12-09T20:38:20+00:00",
+   "notified_at": "2026-12-09T20:38:20+00:00",
+   "best_price": 16.5
+  },
+  "plazavea:100371246": {
+   "price": 16.5,
+   "discount": 22.1,
+   "first_seen": "2026-12-09T20:38:20+00:00",
+   "notified_at": "2026-12-09T20:38:20+00:00",
+   "best_price": 16.5
+  },
+  "plazavea:100371247": {
+   "price": 17.9,
+   "discount": 20.9,
+   "first_seen": "2026-12-10T01:26:24+00:00",
+   "notified_at": "2026-12-10T01:26:24+00:00",
+   "best_price": 17.9
+  },
+  "plazavea:100377895": {
+   "price": 3.3,
+   "discount": 17.5,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 3.3
+  },
+  "plazavea:100396061": {
+   "price": 7.2,
+   "discount": 15.29,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:100404566": {
+   "price": 22.9,
+   "discount": 17.92,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:100410194": {
+   "price": 13.9,
+   "discount": 29.44,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 13.9
+  },
+  "plazavea:100410309": {
+   "price": 19.4,
+   "discount": 22.4,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 19.4
+  },
+  "plazavea:100415835": {
+   "price": 10.7,
+   "discount": 23.02,
+   "first_seen": "2026-12-09T20:36:17+00:00",
+   "notified_at": "2026-12-09T20:36:17+00:00",
+   "best_price": 10.7
+  },
+  "plazavea:100415890": {
+   "price": 15.5,
+   "discount": 17.99,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 15.5
+  },
+  "plazavea:100419505": {
+   "price": 9.81,
+   "discount": 16.79,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 9.81
+  },
+  "plazavea:100422855": {
+   "price": 12.9,
+   "discount": 21.82,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 12.9
+  },
+  "plazavea:100428810": {
+   "price": 6.0,
+   "discount": 29.41,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 6.0
+  },
+  "plazavea:100428812": {
+   "price": 11.6,
+   "discount": 31.76,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 11.6
+  },
+  "plazavea:100448023": {
+   "price": 25.9,
+   "discount": 16.18,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 25.9
+  },
+  "plazavea:100454658": {
+   "price": 7.9,
+   "discount": 46.98,
+   "first_seen": "2026-12-11T08:00:16+00:00",
+   "notified_at": "2026-12-11T08:00:16+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:100454659": {
+   "price": 7.9,
+   "discount": 46.98,
+   "first_seen": "2026-12-11T08:00:38+00:00",
+   "notified_at": "2026-12-11T08:00:38+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:100470747": {
+   "price": 17.2,
+   "discount": 19.63,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 17.2
+  },
+  "plazavea:100489896": {
+   "price": 7.2,
+   "discount": 25.77,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:100489898": {
+   "price": 7.2,
+   "discount": 25.77,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:100489899": {
+   "price": 7.2,
+   "discount": 25.77,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:100492856": {
+   "price": 8.9,
+   "discount": 15.24,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:100492860": {
+   "price": 4.0,
+   "discount": 27.27,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 4.0
+  },
+  "plazavea:100492861": {
+   "price": 4.0,
+   "discount": 24.53,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 4.0
+  },
+  "plazavea:100492863": {
+   "price": 8.9,
+   "discount": 15.24,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:100492865": {
+   "price": 2.9,
+   "discount": 17.14,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 2.9
+  },
+  "plazavea:100494852": {
+   "price": 12.9,
+   "discount": 33.6,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 12.9
+  },
+  "plazavea:100494855": {
+   "price": 12.9,
+   "discount": 33.6,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 12.9
+  },
+  "plazavea:100496589": {
+   "price": 7.9,
+   "discount": 28.18,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:100500228": {
+   "price": 20.9,
+   "discount": 25.09,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 20.9
+  },
+  "plazavea:100500229": {
+   "price": 20.9,
+   "discount": 25.09,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 20.9
+  },
+  "plazavea:100506802": {
+   "price": 6.8,
+   "discount": 27.66,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 6.8
+  },
+  "plazavea:100514100": {
+   "price": 31.9,
+   "discount": 20.05,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 31.9
+  },
+  "plazavea:100514424": {
+   "price": 25.5,
+   "discount": 20.06,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 25.5
+  },
+  "plazavea:100514426": {
+   "price": 25.5,
+   "discount": 20.06,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 25.5
+  },
+  "plazavea:100520090": {
+   "price": 1.6,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 1.6
+  },
+  "plazavea:100524786": {
+   "price": 8.5,
+   "discount": 28.57,
+   "first_seen": "2026-12-11T23:15:19+00:00",
+   "notified_at": "2026-12-11T23:15:19+00:00",
+   "best_price": 8.5
+  },
+  "plazavea:100524793": {
+   "price": 9.9,
+   "discount": 18.85,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:100549240": {
+   "price": 37.9,
+   "discount": 24.05,
+   "first_seen": "2026-12-11T08:03:23+00:00",
+   "notified_at": "2026-12-11T08:03:23+00:00",
+   "best_price": 37.9
+  },
+  "plazavea:100552478": {
+   "price": 19.9,
+   "discount": 15.32,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:100553104": {
+   "price": 9.9,
+   "discount": 26.67,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:100594493": {
+   "price": 22.9,
+   "discount": 23.41,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:100596916": {
+   "price": 2.9,
+   "discount": 17.14,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 2.4
+  },
+  "plazavea:100604603": {
+   "price": 21.9,
+   "discount": 26.76,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 21.9
+  },
+  "plazavea:100653806": {
+   "price": 36.9,
+   "discount": 24.69,
+   "first_seen": "2026-12-11T23:17:40+00:00",
+   "notified_at": "2026-12-11T23:17:40+00:00",
+   "best_price": 36.9
+  },
+  "plazavea:100654505": {
+   "price": 22.9,
+   "discount": 23.41,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:100655546": {
+   "price": 2.9,
+   "discount": 17.14,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 2.4
+  },
+  "plazavea:100663530": {
+   "price": 23.9,
+   "discount": 20.07,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 23.9
+  },
+  "plazavea:100663534": {
+   "price": 23.9,
+   "discount": 20.07,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 23.9
+  },
+  "plazavea:100673747": {
+   "price": 5.9,
+   "discount": 24.36,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 5.9
+  },
+  "plazavea:100673748": {
+   "price": 5.9,
+   "discount": 24.36,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 5.9
+  },
+  "plazavea:100673762": {
+   "price": 7.2,
+   "discount": 15.29,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:100673763": {
+   "price": 7.2,
+   "discount": 15.29,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:100680504": {
+   "price": 36.9,
+   "discount": 24.69,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 36.9
+  },
+  "plazavea:100685942": {
+   "price": 16.79,
+   "discount": 19.67,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 16.79
+  },
+  "plazavea:100685975": {
+   "price": 6.7,
+   "discount": 29.47,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 6.7
+  },
+  "plazavea:100685977": {
+   "price": 2.8,
+   "discount": 30.0,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 2.8
+  },
+  "plazavea:100685978": {
+   "price": 4.8,
+   "discount": 30.43,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 4.8
+  },
+  "plazavea:100685979": {
+   "price": 5.3,
+   "discount": 29.33,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 5.3
+  },
+  "plazavea:100685981": {
+   "price": 7.6,
+   "discount": 30.28,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 7.6
+  },
+  "plazavea:100685983": {
+   "price": 2.8,
+   "discount": 30.0,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 2.8
+  },
+  "plazavea:100685985": {
+   "price": 2.8,
+   "discount": 30.0,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 2.8
+  },
+  "plazavea:100704046": {
+   "price": 12.9,
+   "discount": 33.6,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 12.9
+  },
+  "plazavea:100704060": {
+   "price": 18.1,
+   "discount": 22.98,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 18.1
+  },
+  "plazavea:100736638": {
+   "price": 13.9,
+   "discount": 30.15,
+   "first_seen": "2026-12-09T20:36:14+00:00",
+   "notified_at": "2026-12-09T20:36:14+00:00",
+   "best_price": 13.9
+  },
+  "plazavea:100736759": {
+   "price": 5.4,
+   "discount": 25.0,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 5.4
+  },
+  "plazavea:100792723": {
+   "price": 6.9,
+   "discount": 18.73,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 6.9
+  },
+  "plazavea:100794338": {
+   "price": 7.9,
+   "discount": 33.61,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:100794339": {
+   "price": 7.9,
+   "discount": 27.52,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:100816573": {
+   "price": 7.6,
+   "discount": 30.28,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 7.6
+  },
+  "plazavea:100816574": {
+   "price": 3.2,
+   "discount": 28.89,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 3.2
+  },
+  "plazavea:100816576": {
+   "price": 4.6,
+   "discount": 29.23,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 4.6
+  },
+  "plazavea:100816577": {
+   "price": 9.5,
+   "discount": 29.63,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 9.5
+  },
+  "plazavea:100827620": {
+   "price": 26.9,
+   "discount": 29.21,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 26.9
+  },
+  "plazavea:100828011": {
+   "price": 6.5,
+   "discount": 20.73,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 6.5
+  },
+  "plazavea:100832251": {
+   "price": 4.0,
+   "discount": 28.57,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 4.0
+  },
+  "plazavea:100832291": {
+   "price": 5.9,
+   "discount": 21.33,
+   "first_seen": "2026-12-11T08:03:26+00:00",
+   "notified_at": "2026-12-11T08:03:26+00:00",
+   "best_price": 5.9
+  },
+  "plazavea:100832293": {
+   "price": 5.8,
+   "discount": 22.67,
+   "first_seen": "2026-12-11T08:00:30+00:00",
+   "notified_at": "2026-12-11T08:00:30+00:00",
+   "best_price": 5.8
+  },
+  "plazavea:100832295": {
+   "price": 5.9,
+   "discount": 21.33,
+   "first_seen": "2026-12-11T08:03:26+00:00",
+   "notified_at": "2026-12-11T08:03:26+00:00",
+   "best_price": 5.9
+  },
+  "plazavea:100832298": {
+   "price": 5.9,
+   "discount": 21.33,
+   "first_seen": "2026-12-11T08:00:53+00:00",
+   "notified_at": "2026-12-11T08:00:53+00:00",
+   "best_price": 5.9
+  },
+  "plazavea:100832303": {
+   "price": 5.9,
+   "discount": 21.33,
+   "first_seen": "2026-12-11T08:03:26+00:00",
+   "notified_at": "2026-12-11T08:03:26+00:00",
+   "best_price": 5.9
+  },
+  "plazavea:100840978": {
+   "price": 7.9,
+   "discount": 20.2,
+   "first_seen": "2026-12-10T15:59:38+00:00",
+   "notified_at": "2026-12-10T15:59:38+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:100841782": {
+   "price": 15.9,
+   "discount": 20.1,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 15.9
+  },
+  "plazavea:100841783": {
+   "price": 15.9,
+   "discount": 15.43,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 15.9
+  },
+  "plazavea:100849145": {
+   "price": 11.5,
+   "discount": 22.82,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 11.5
+  },
+  "plazavea:100849154": {
+   "price": 11.5,
+   "discount": 22.82,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 11.5
+  },
+  "plazavea:100851741": {
+   "price": 6.9,
+   "discount": 30.3,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 6.9
+  },
+  "plazavea:100851751": {
+   "price": 139.9,
+   "discount": 26.33,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 139.9
+  },
+  "plazavea:100851752": {
+   "price": 139.9,
+   "discount": 26.33,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 139.9
+  },
+  "plazavea:100851936": {
+   "price": 6.8,
+   "discount": 15.0,
+   "first_seen": "2026-12-12T04:07:26+00:00",
+   "notified_at": "2026-12-12T04:07:26+00:00",
+   "best_price": 6.8
+  },
+  "plazavea:100861959": {
+   "price": 6.6,
+   "discount": 15.38,
+   "first_seen": "2026-12-12T04:07:22+00:00",
+   "notified_at": "2026-12-12T04:07:22+00:00",
+   "best_price": 6.6
+  },
+  "plazavea:100861963": {
+   "price": 15.0,
+   "discount": 24.24,
+   "first_seen": "2026-12-12T04:06:25+00:00",
+   "notified_at": "2026-12-12T04:06:25+00:00",
+   "best_price": 15.0
+  },
+  "plazavea:100865677": {
+   "price": 16.9,
+   "discount": 15.08,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 16.9
+  },
+  "plazavea:100866783": {
+   "price": 4.6,
+   "discount": 16.36,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 4.6
+  },
+  "plazavea:100877491": {
+   "price": 5.5,
+   "discount": 24.66,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 5.5
+  },
+  "plazavea:100877500": {
+   "price": 8.7,
+   "discount": 32.56,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 8.7
+  },
+  "plazavea:100887261": {
+   "price": 10.9,
+   "discount": 22.14,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:100887272": {
+   "price": 36.9,
+   "discount": 24.54,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 36.9
+  },
+  "plazavea:100887275": {
+   "price": 36.9,
+   "discount": 24.54,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 36.9
+  },
+  "plazavea:100887279": {
+   "price": 30.9,
+   "discount": 15.34,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 30.9
+  },
+  "plazavea:100891548": {
+   "price": 24.9,
+   "discount": 16.72,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:100891549": {
+   "price": 13.9,
+   "discount": 22.78,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 13.9
+  },
+  "plazavea:100891565": {
+   "price": 48.9,
+   "discount": 24.65,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 48.9
+  },
+  "plazavea:100891566": {
+   "price": 48.9,
+   "discount": 24.65,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 48.9
+  },
+  "plazavea:100891567": {
+   "price": 28.7,
+   "discount": 17.77,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 28.7
+  },
+  "plazavea:100891568": {
+   "price": 32.9,
+   "discount": 25.06,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 32.9
+  },
+  "plazavea:100891598": {
+   "price": 45.9,
+   "discount": 25.37,
+   "first_seen": "2026-12-10T01:26:21+00:00",
+   "notified_at": "2026-12-10T01:26:21+00:00",
+   "best_price": 45.9
+  },
+  "plazavea:100891603": {
+   "price": 29.9,
+   "discount": 18.97,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 29.9
+  },
+  "plazavea:100891607": {
+   "price": 45.9,
+   "discount": 25.37,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 45.9
+  },
+  "plazavea:100891608": {
+   "price": 29.9,
+   "discount": 18.31,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 29.9
+  },
+  "plazavea:100891630": {
+   "price": 3.9,
+   "discount": 43.48,
+   "first_seen": "2026-12-10T15:57:41+00:00",
+   "notified_at": "2026-12-10T15:57:41+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:100891639": {
+   "price": 3.9,
+   "discount": 43.48,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:100909714": {
+   "price": 17.9,
+   "discount": 26.03,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 17.9
+  },
+  "plazavea:100909758": {
+   "price": 5.0,
+   "discount": 16.67,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 5.0
+  },
+  "plazavea:100909760": {
+   "price": 5.0,
+   "discount": 16.67,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 5.0
+  },
+  "plazavea:100917194": {
+   "price": 20.4,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 20.4
+  },
+  "plazavea:100917228": {
+   "price": 44.4,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 44.4
+  },
+  "plazavea:100924651": {
+   "price": 19.8,
+   "discount": 20.16,
+   "first_seen": "2026-12-11T23:17:40+00:00",
+   "notified_at": "2026-12-11T23:17:40+00:00",
+   "best_price": 19.8
+  },
+  "plazavea:100926463": {
+   "price": 36.9,
+   "discount": 24.69,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 36.9
+  },
+  "plazavea:100930090": {
+   "price": 8.9,
+   "discount": 16.04,
+   "first_seen": "2026-12-12T04:07:19+00:00",
+   "notified_at": "2026-12-12T04:07:19+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:100930091": {
+   "price": 8.9,
+   "discount": 16.04,
+   "first_seen": "2026-12-12T04:07:15+00:00",
+   "notified_at": "2026-12-12T04:07:15+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:100939665": {
+   "price": 15.4,
+   "discount": 18.52,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 15.4
+  },
+  "plazavea:100949737": {
+   "price": 10.0,
+   "discount": 16.67,
+   "first_seen": "2026-12-12T04:06:44+00:00",
+   "notified_at": "2026-12-12T04:06:44+00:00",
+   "best_price": 10.0
+  },
+  "plazavea:100949747": {
+   "price": 8.2,
+   "discount": 16.33,
+   "first_seen": "2026-12-12T04:06:49+00:00",
+   "notified_at": "2026-12-12T04:06:49+00:00",
+   "best_price": 8.2
+  },
+  "plazavea:100949748": {
+   "price": 8.2,
+   "discount": 16.33,
+   "first_seen": "2026-12-12T04:07:12+00:00",
+   "notified_at": "2026-12-12T04:07:12+00:00",
+   "best_price": 8.2
+  },
+  "plazavea:100959994": {
+   "price": 7.8,
+   "discount": 28.44,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 7.8
+  },
+  "plazavea:100959995": {
+   "price": 7.8,
+   "discount": 28.44,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 7.8
+  },
+  "plazavea:100959996": {
+   "price": 7.8,
+   "discount": 28.44,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 7.8
+  },
+  "plazavea:100962765": {
+   "price": 8.9,
+   "discount": 35.97,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:100962766": {
+   "price": 8.9,
+   "discount": 35.97,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:100962767": {
+   "price": 8.9,
+   "discount": 35.97,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:100962768": {
+   "price": 8.9,
+   "discount": 35.97,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:100970942": {
+   "price": 31.9,
+   "discount": 20.05,
+   "first_seen": "2026-12-10T15:59:38+00:00",
+   "notified_at": "2026-12-10T15:59:38+00:00",
+   "best_price": 31.9
+  },
+  "plazavea:100986530": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:100986532": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:100990618": {
+   "price": 20.9,
+   "discount": 15.04,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 20.9
+  },
+  "plazavea:100990998": {
+   "price": 5.9,
+   "discount": 24.36,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 5.9
+  },
+  "plazavea:100990999": {
+   "price": 5.9,
+   "discount": 24.36,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 5.9
+  },
+  "plazavea:101021450": {
+   "price": 15.9,
+   "discount": 15.87,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 15.9
+  },
+  "plazavea:101021454": {
+   "price": 15.4,
+   "discount": 18.52,
+   "first_seen": "2026-12-09T20:38:30+00:00",
+   "notified_at": "2026-12-09T20:38:30+00:00",
+   "best_price": 15.4
+  },
+  "plazavea:101021504": {
+   "price": 7.2,
+   "discount": 22.58,
+   "first_seen": "2026-12-11T23:15:52+00:00",
+   "notified_at": "2026-12-11T23:15:52+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:101021581": {
+   "price": 9.2,
+   "discount": 23.33,
+   "first_seen": "2026-12-11T08:02:58+00:00",
+   "notified_at": "2026-12-11T08:02:58+00:00",
+   "best_price": 9.2
+  },
+  "plazavea:101032386": {
+   "price": 10.0,
+   "discount": 24.24,
+   "first_seen": "2026-12-09T20:38:20+00:00",
+   "notified_at": "2026-12-09T20:38:20+00:00",
+   "best_price": 10.0
+  },
+  "plazavea:101032408": {
+   "price": 9.7,
+   "discount": 18.49,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 9.7
+  },
+  "plazavea:101033188": {
+   "price": 7.9,
+   "discount": 20.2,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:101033616": {
+   "price": 9.9,
+   "discount": 23.26,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:101033618": {
+   "price": 9.9,
+   "discount": 23.26,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:101039378": {
+   "price": 11.4,
+   "discount": 15.56,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 11.4
+  },
+  "plazavea:101039464": {
+   "price": 13.5,
+   "discount": 15.62,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 13.5
+  },
+  "plazavea:101039768": {
+   "price": 139.9,
+   "discount": 26.33,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 139.9
+  },
+  "plazavea:101043883": {
+   "price": 37.9,
+   "discount": 24.05,
+   "first_seen": "2026-12-11T08:03:23+00:00",
+   "notified_at": "2026-12-11T08:03:23+00:00",
+   "best_price": 37.9
+  },
+  "plazavea:101057711": {
+   "price": 8.2,
+   "discount": 16.33,
+   "first_seen": "2026-12-12T04:06:54+00:00",
+   "notified_at": "2026-12-12T04:06:54+00:00",
+   "best_price": 8.2
+  },
+  "plazavea:101066023": {
+   "price": 15.5,
+   "discount": 17.55,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 15.5
+  },
+  "plazavea:101066036": {
+   "price": 4.0,
+   "discount": 24.53,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 4.0
+  },
+  "plazavea:101066494": {
+   "price": 12.9,
+   "discount": 33.6,
+   "first_seen": "2026-12-11T23:17:40+00:00",
+   "notified_at": "2026-12-11T23:17:40+00:00",
+   "best_price": 12.9
+  },
+  "plazavea:101066636": {
+   "price": 4.0,
+   "discount": 40.3,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 4.0
+  },
+  "plazavea:101072295": {
+   "price": 36.9,
+   "discount": 24.69,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 36.9
+  },
+  "plazavea:101076396": {
+   "price": 17.5,
+   "discount": 20.45,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 17.5
+  },
+  "plazavea:101076398": {
+   "price": 3.9,
+   "discount": 37.1,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:101076399": {
+   "price": 14.7,
+   "discount": 21.39,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 14.7
+  },
+  "plazavea:101076400": {
+   "price": 3.9,
+   "discount": 37.1,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:101076402": {
+   "price": 17.7,
+   "discount": 19.55,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 17.7
+  },
+  "plazavea:101101903": {
+   "price": 19.3,
+   "discount": 40.8,
+   "first_seen": "2026-12-10T15:57:59+00:00",
+   "notified_at": "2026-12-10T15:57:59+00:00",
+   "best_price": 19.3
+  },
+  "plazavea:101101910": {
+   "price": 17.8,
+   "discount": 43.49,
+   "first_seen": "2026-12-10T15:57:23+00:00",
+   "notified_at": "2026-12-10T15:57:23+00:00",
+   "best_price": 17.8
+  },
+  "plazavea:101101930": {
+   "price": 9.9,
+   "discount": 26.67,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:101101943": {
+   "price": 9.9,
+   "discount": 17.5,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:101101944": {
+   "price": 24.9,
+   "discount": 16.72,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:101111941": {
+   "price": 9.9,
+   "discount": 22.66,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:101111942": {
+   "price": 9.9,
+   "discount": 22.66,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:101111943": {
+   "price": 9.9,
+   "discount": 22.66,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:101125543": {
+   "price": 10.4,
+   "discount": 19.38,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 10.4
+  },
+  "plazavea:101143378": {
+   "price": 12.0,
+   "discount": 69.92,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101143379": {
+   "price": 18.0,
+   "discount": 69.95,
+   "first_seen": "2026-12-09T20:36:00+00:00",
+   "notified_at": "2026-12-09T20:36:00+00:00",
+   "best_price": 18.0
+  },
+  "plazavea:101143380": {
+   "price": 12.0,
+   "discount": 69.92,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101143382": {
+   "price": 15.0,
+   "discount": 69.94,
+   "first_seen": "2026-12-09T20:36:41+00:00",
+   "notified_at": "2026-12-09T20:36:41+00:00",
+   "best_price": 15.0
+  },
+  "plazavea:101143383": {
+   "price": 12.0,
+   "discount": 69.92,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101143385": {
+   "price": 12.0,
+   "discount": 69.92,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101143386": {
+   "price": 18.0,
+   "discount": 69.95,
+   "first_seen": "2026-12-10T15:57:51+00:00",
+   "notified_at": "2026-12-10T15:57:51+00:00",
+   "best_price": 18.0
+  },
+  "plazavea:101143387": {
+   "price": 12.0,
+   "discount": 69.92,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101143388": {
+   "price": 21.0,
+   "discount": 69.96,
+   "first_seen": "2026-12-10T15:57:16+00:00",
+   "notified_at": "2026-12-10T15:57:16+00:00",
+   "best_price": 21.0
+  },
+  "plazavea:101143389": {
+   "price": 15.0,
+   "discount": 69.94,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 15.0
+  },
+  "plazavea:101143390": {
+   "price": 15.0,
+   "discount": 69.94,
+   "first_seen": "2026-12-09T20:36:21+00:00",
+   "notified_at": "2026-12-09T20:36:21+00:00",
+   "best_price": 15.0
+  },
+  "plazavea:101143391": {
+   "price": 12.0,
+   "discount": 69.92,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101143392": {
+   "price": 15.0,
+   "discount": 69.94,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 15.0
+  },
+  "plazavea:101143394": {
+   "price": 12.0,
+   "discount": 69.92,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101143398": {
+   "price": 12.0,
+   "discount": 69.92,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101143399": {
+   "price": 12.0,
+   "discount": 69.92,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101143400": {
+   "price": 18.0,
+   "discount": 69.95,
+   "first_seen": "2026-12-10T15:57:33+00:00",
+   "notified_at": "2026-12-10T15:57:33+00:00",
+   "best_price": 18.0
+  },
+  "plazavea:101143403": {
+   "price": 12.0,
+   "discount": 69.92,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101143404": {
+   "price": 12.0,
+   "discount": 69.92,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101143976": {
+   "price": 27.9,
+   "discount": 23.56,
+   "first_seen": "2026-12-10T15:59:38+00:00",
+   "notified_at": "2026-12-10T15:59:38+00:00",
+   "best_price": 27.9
+  },
+  "plazavea:101143999": {
+   "price": 15.0,
+   "discount": 69.94,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 15.0
+  },
+  "plazavea:101152490": {
+   "price": 10.2,
+   "discount": 34.19,
+   "first_seen": "2026-12-11T08:00:45+00:00",
+   "notified_at": "2026-12-11T08:00:45+00:00",
+   "best_price": 10.2
+  },
+  "plazavea:101152501": {
+   "price": 12.0,
+   "discount": 17.24,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101152502": {
+   "price": 12.0,
+   "discount": 17.24,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101152503": {
+   "price": 12.0,
+   "discount": 17.24,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101176231": {
+   "price": 5.3,
+   "discount": 29.33,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 5.3
+  },
+  "plazavea:101178405": {
+   "price": 18.2,
+   "discount": 29.73,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 18.2
+  },
+  "plazavea:101178419": {
+   "price": 29.5,
+   "discount": 22.16,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 29.5
+  },
+  "plazavea:101178444": {
+   "price": 12.0,
+   "discount": 17.24,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101184901": {
+   "price": 12.5,
+   "discount": 19.35,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 12.5
+  },
+  "plazavea:101188746": {
+   "price": 11.9,
+   "discount": 20.67,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 11.9
+  },
+  "plazavea:101188787": {
+   "price": 14.9,
+   "discount": 17.22,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:101188791": {
+   "price": 14.9,
+   "discount": 17.22,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:101188802": {
+   "price": 8.5,
+   "discount": 22.9,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 8.5
+  },
+  "plazavea:101189665": {
+   "price": 15.9,
+   "discount": 35.37,
+   "first_seen": "2026-12-11T23:15:41+00:00",
+   "notified_at": "2026-12-11T23:15:41+00:00",
+   "best_price": 15.9
+  },
+  "plazavea:101189978": {
+   "price": 20.5,
+   "discount": 16.67,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 20.5
+  },
+  "plazavea:101190351": {
+   "price": 7.2,
+   "discount": 25.77,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:101198137": {
+   "price": 8.8,
+   "discount": 26.67,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 8.8
+  },
+  "plazavea:101219533": {
+   "price": 16.9,
+   "discount": 21.4,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 16.9
+  },
+  "plazavea:101251099": {
+   "price": 44.9,
+   "discount": 24.92,
+   "first_seen": "2026-12-10T22:24:34+00:00",
+   "notified_at": "2026-12-10T22:24:34+00:00",
+   "best_price": 44.9
+  },
+  "plazavea:101251100": {
+   "price": 44.9,
+   "discount": 24.92,
+   "first_seen": "2026-12-10T22:24:27+00:00",
+   "notified_at": "2026-12-10T22:24:27+00:00",
+   "best_price": 44.9
+  },
+  "plazavea:101251102": {
+   "price": 69.9,
+   "discount": 21.28,
+   "first_seen": "2026-12-09T20:38:20+00:00",
+   "notified_at": "2026-12-09T20:38:20+00:00",
+   "best_price": 69.9
+  },
+  "plazavea:101251104": {
+   "price": 44.9,
+   "discount": 24.92,
+   "first_seen": "2026-12-10T22:24:30+00:00",
+   "notified_at": "2026-12-10T22:24:30+00:00",
+   "best_price": 44.9
+  },
+  "plazavea:101270804": {
+   "price": 22.0,
+   "discount": 15.06,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 22.0
+  },
+  "plazavea:101280197": {
+   "price": 9.8,
+   "discount": 24.03,
+   "first_seen": "2026-12-09T20:38:27+00:00",
+   "notified_at": "2026-12-09T20:38:27+00:00",
+   "best_price": 9.8
+  },
+  "plazavea:101346379": {
+   "price": 23.9,
+   "discount": 17.3,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 23.9
+  },
+  "plazavea:101346419": {
+   "price": 18.7,
+   "discount": 18.7,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 18.7
+  },
+  "plazavea:101346420": {
+   "price": 18.7,
+   "discount": 18.7,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 18.7
+  },
+  "plazavea:101346421": {
+   "price": 18.7,
+   "discount": 18.7,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 18.7
+  },
+  "plazavea:101359773": {
+   "price": 1.9,
+   "discount": 24.0,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 1.9
+  },
+  "plazavea:101359774": {
+   "price": 1.9,
+   "discount": 24.0,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 1.9
+  },
+  "plazavea:101385802": {
+   "price": 22.9,
+   "discount": 23.41,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:101385804": {
+   "price": 22.9,
+   "discount": 23.41,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:101400066": {
+   "price": 2.5,
+   "discount": 50.98,
+   "first_seen": "2026-12-09T20:36:24+00:00",
+   "notified_at": "2026-12-09T20:36:24+00:00",
+   "best_price": 2.5
+  },
+  "plazavea:101400067": {
+   "price": 2.5,
+   "discount": 50.98,
+   "first_seen": "2026-12-11T23:15:16+00:00",
+   "notified_at": "2026-12-11T23:15:16+00:00",
+   "best_price": 2.5
+  },
+  "plazavea:101400091": {
+   "price": 7.2,
+   "discount": 25.77,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:101400093": {
+   "price": 7.2,
+   "discount": 25.77,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:101400128": {
+   "price": 23.9,
+   "discount": 20.07,
+   "first_seen": "2026-12-10T15:59:38+00:00",
+   "notified_at": "2026-12-10T15:59:38+00:00",
+   "best_price": 23.9
+  },
+  "plazavea:101412928": {
+   "price": 9.9,
+   "discount": 33.56,
+   "first_seen": "2026-12-10T15:58:02+00:00",
+   "notified_at": "2026-12-10T15:58:02+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:101412930": {
+   "price": 9.9,
+   "discount": 33.56,
+   "first_seen": "2026-12-10T15:57:44+00:00",
+   "notified_at": "2026-12-10T15:57:44+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:101419477": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:101419478": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:101433377": {
+   "price": 34.2,
+   "discount": 19.53,
+   "first_seen": "2026-12-11T23:16:02+00:00",
+   "notified_at": "2026-12-11T23:16:02+00:00",
+   "best_price": 34.2
+  },
+  "plazavea:101440302": {
+   "price": 18.2,
+   "discount": 29.73,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 18.2
+  },
+  "plazavea:101442199": {
+   "price": 7.2,
+   "discount": 25.77,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:101442278": {
+   "price": 11.4,
+   "discount": 15.56,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 11.4
+  },
+  "plazavea:101442302": {
+   "price": 13.0,
+   "discount": 49.81,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 13.0
+  },
+  "plazavea:101442303": {
+   "price": 13.0,
+   "discount": 49.81,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 13.0
+  },
+  "plazavea:101442305": {
+   "price": 7.5,
+   "discount": 21.05,
+   "first_seen": "2026-12-11T08:02:58+00:00",
+   "notified_at": "2026-12-11T08:02:58+00:00",
+   "best_price": 7.5
+  },
+  "plazavea:101443669": {
+   "price": 14.9,
+   "discount": 21.16,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:101457187": {
+   "price": 9.9,
+   "discount": 60.24,
+   "first_seen": "2026-12-10T15:57:19+00:00",
+   "notified_at": "2026-12-10T15:57:19+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:101457199": {
+   "price": 19.9,
+   "discount": 20.08,
+   "first_seen": "2026-12-09T20:38:27+00:00",
+   "notified_at": "2026-12-09T20:38:27+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:101457237": {
+   "price": 27.9,
+   "discount": 15.2,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 27.9
+  },
+  "plazavea:101492836": {
+   "price": 9.2,
+   "discount": 20.0,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 9.2
+  },
+  "plazavea:101492847": {
+   "price": 8.1,
+   "discount": 18.18,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 8.1
+  },
+  "plazavea:101492848": {
+   "price": 8.1,
+   "discount": 18.18,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 8.1
+  },
+  "plazavea:101492905": {
+   "price": 23.9,
+   "discount": 20.07,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 23.9
+  },
+  "plazavea:101492907": {
+   "price": 19.9,
+   "discount": 20.08,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:101492908": {
+   "price": 31.1,
+   "discount": 20.05,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 31.1
+  },
+  "plazavea:101492909": {
+   "price": 51.9,
+   "discount": 20.03,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 51.9
+  },
+  "plazavea:101492912": {
+   "price": 12.9,
+   "discount": 16.77,
+   "first_seen": "2026-12-10T22:24:20+00:00",
+   "notified_at": "2026-12-10T22:24:20+00:00",
+   "best_price": 12.9
+  },
+  "plazavea:101492913": {
+   "price": 10.9,
+   "discount": 16.15,
+   "first_seen": "2026-12-10T15:59:35+00:00",
+   "notified_at": "2026-12-10T15:59:35+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:101492950": {
+   "price": 11.79,
+   "discount": 28.55,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 11.79
+  },
+  "plazavea:101492953": {
+   "price": 8.6,
+   "discount": 20.37,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 8.6
+  },
+  "plazavea:101531964": {
+   "price": 6.5,
+   "discount": 20.73,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 6.5
+  },
+  "plazavea:101548017": {
+   "price": 35.0,
+   "discount": 16.67,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 35.0
+  },
+  "plazavea:101560246": {
+   "price": 8.3,
+   "discount": 30.25,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 8.3
+  },
+  "plazavea:101560247": {
+   "price": 8.3,
+   "discount": 30.25,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 8.3
+  },
+  "plazavea:101573638": {
+   "price": 12.6,
+   "discount": 16.0,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 12.6
+  },
+  "plazavea:101582322": {
+   "price": 27.9,
+   "discount": 20.06,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 27.9
+  },
+  "plazavea:101582349": {
+   "price": 17.9,
+   "discount": 16.74,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 17.9
+  },
+  "plazavea:101582351": {
+   "price": 23.9,
+   "discount": 16.43,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 23.9
+  },
+  "plazavea:101593929": {
+   "price": 6.0,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 6.0
+  },
+  "plazavea:1016": {
+   "price": 52.9,
+   "discount": 19.24,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 52.9
+  },
+  "plazavea:101620271": {
+   "price": 11.09,
+   "discount": 20.22,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 11.09
+  },
+  "plazavea:101624714": {
+   "price": 19.9,
+   "discount": 33.44,
+   "first_seen": "2026-12-09T20:38:27+00:00",
+   "notified_at": "2026-12-10T15:57:37+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:101624723": {
+   "price": 19.9,
+   "discount": 20.08,
+   "first_seen": "2026-12-09T20:38:27+00:00",
+   "notified_at": "2026-12-09T20:38:27+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:101624726": {
+   "price": 19.9,
+   "discount": 33.44,
+   "first_seen": "2026-12-09T20:38:27+00:00",
+   "notified_at": "2026-12-10T15:57:56+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:101624728": {
+   "price": 19.9,
+   "discount": 20.08,
+   "first_seen": "2026-12-09T20:38:27+00:00",
+   "notified_at": "2026-12-09T20:38:27+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:101624850": {
+   "price": 8.9,
+   "discount": 15.24,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:101624878": {
+   "price": 24.6,
+   "discount": 15.17,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 24.6
+  },
+  "plazavea:101682748": {
+   "price": 33.2,
+   "discount": 16.79,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 33.2
+  },
+  "plazavea:101682760": {
+   "price": 4.2,
+   "discount": 20.75,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 4.2
+  },
+  "plazavea:101682761": {
+   "price": 4.2,
+   "discount": 20.75,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 4.2
+  },
+  "plazavea:101682762": {
+   "price": 4.2,
+   "discount": 20.75,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 4.2
+  },
+  "plazavea:101684538": {
+   "price": 20.2,
+   "discount": 15.83,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 20.2
+  },
+  "plazavea:101707522": {
+   "price": 19.9,
+   "discount": 33.44,
+   "first_seen": "2026-12-10T22:24:12+00:00",
+   "notified_at": "2026-12-10T22:24:12+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:101707576": {
+   "price": 12.9,
+   "discount": 33.6,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 12.9
+  },
+  "plazavea:101707594": {
+   "price": 3.9,
+   "discount": 17.02,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:101722585": {
+   "price": 4.4,
+   "discount": 32.31,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 4.4
+  },
+  "plazavea:101722586": {
+   "price": 4.4,
+   "discount": 32.31,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 4.4
+  },
+  "plazavea:101722651": {
+   "price": 16.4,
+   "discount": 25.11,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 16.4
+  },
+  "plazavea:101742752": {
+   "price": 7.8,
+   "discount": 17.89,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 7.8
+  },
+  "plazavea:101742753": {
+   "price": 4.0,
+   "discount": 27.27,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 4.0
+  },
+  "plazavea:101742757": {
+   "price": 6.1,
+   "discount": 18.67,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 6.1
+  },
+  "plazavea:101742759": {
+   "price": 1.9,
+   "discount": 24.0,
+   "first_seen": "2026-12-10T15:59:35+00:00",
+   "notified_at": "2026-12-10T15:59:35+00:00",
+   "best_price": 1.9
+  },
+  "plazavea:101755146": {
+   "price": 9.9,
+   "discount": 28.78,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:101789096": {
+   "price": 111.1,
+   "discount": 29.4,
+   "first_seen": "2026-12-09T07:05:48+00:00",
+   "notified_at": "2026-12-09T07:05:48+00:00",
+   "best_price": 111.1
+  },
+  "plazavea:101789100": {
+   "price": 8.9,
+   "discount": 28.8,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:101789113": {
+   "price": 10.9,
+   "discount": 24.83,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:101800217": {
+   "price": 3.7,
+   "discount": 24.49,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 3.7
+  },
+  "plazavea:101800218": {
+   "price": 9.7,
+   "discount": 24.81,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 9.7
+  },
+  "plazavea:101800224": {
+   "price": 22.9,
+   "discount": 17.92,
+   "first_seen": "2026-12-10T22:26:25+00:00",
+   "notified_at": "2026-12-10T22:26:25+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:101800226": {
+   "price": 10.9,
+   "discount": 16.15,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:101800227": {
+   "price": 10.2,
+   "discount": 15.0,
+   "first_seen": "2026-12-12T04:07:29+00:00",
+   "notified_at": "2026-12-12T04:07:29+00:00",
+   "best_price": 10.2
+  },
+  "plazavea:101800236": {
+   "price": 7.9,
+   "discount": 20.2,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:101800246": {
+   "price": 5.6,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 5.6
+  },
+  "plazavea:101800250": {
+   "price": 2.5,
+   "discount": 50.0,
+   "first_seen": "2026-12-09T20:36:45+00:00",
+   "notified_at": "2026-12-09T20:36:45+00:00",
+   "best_price": 2.5
+  },
+  "plazavea:101800251": {
+   "price": 2.5,
+   "discount": 50.0,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 2.5
+  },
+  "plazavea:101800259": {
+   "price": 7.9,
+   "discount": 33.61,
+   "first_seen": "2026-12-11T08:00:57+00:00",
+   "notified_at": "2026-12-11T08:00:57+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:101832693": {
+   "price": 36.9,
+   "discount": 24.54,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 36.9
+  },
+  "plazavea:101838526": {
+   "price": 8.9,
+   "discount": 18.35,
+   "first_seen": "2026-12-09T20:38:30+00:00",
+   "notified_at": "2026-12-09T20:38:30+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:101840061": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:101840063": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:101840676": {
+   "price": 10.1,
+   "discount": 15.13,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 10.1
+  },
+  "plazavea:101840680": {
+   "price": 5.9,
+   "discount": 24.36,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 5.9
+  },
+  "plazavea:101840703": {
+   "price": 26.0,
+   "discount": 23.3,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 26.0
+  },
+  "plazavea:101843980": {
+   "price": 119.0,
+   "discount": 37.04,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 119.0
+  },
+  "plazavea:101885348": {
+   "price": 24.9,
+   "discount": 24.32,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:101908995": {
+   "price": 36.9,
+   "discount": 24.69,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 36.9
+  },
+  "plazavea:101925008": {
+   "price": 4.2,
+   "discount": 20.75,
+   "first_seen": "2026-12-10T01:26:31+00:00",
+   "notified_at": "2026-12-10T01:26:31+00:00",
+   "best_price": 4.2
+  },
+  "plazavea:101926013": {
+   "price": 10.5,
+   "discount": 19.23,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 10.5
+  },
+  "plazavea:101926014": {
+   "price": 10.5,
+   "discount": 19.23,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 10.5
+  },
+  "plazavea:101928347": {
+   "price": 9.8,
+   "discount": 28.47,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 9.8
+  },
+  "plazavea:101934065": {
+   "price": 59.9,
+   "discount": 21.08,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 59.9
+  },
+  "plazavea:101934068": {
+   "price": 7.2,
+   "discount": 22.58,
+   "first_seen": "2026-12-11T23:15:59+00:00",
+   "notified_at": "2026-12-11T23:15:59+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:101934069": {
+   "price": 7.2,
+   "discount": 22.58,
+   "first_seen": "2026-12-11T23:15:55+00:00",
+   "notified_at": "2026-12-11T23:15:55+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:101935499": {
+   "price": 7.2,
+   "discount": 22.58,
+   "first_seen": "2026-12-11T23:15:45+00:00",
+   "notified_at": "2026-12-11T23:15:45+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:101935502": {
+   "price": 3.9,
+   "discount": 20.41,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:101935503": {
+   "price": 3.9,
+   "discount": 20.41,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:101935504": {
+   "price": 3.9,
+   "discount": 20.41,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:101935506": {
+   "price": 3.9,
+   "discount": 20.41,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:101935644": {
+   "price": 6.0,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 6.0
+  },
+  "plazavea:101944373": {
+   "price": 17.5,
+   "discount": 20.45,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 17.5
+  },
+  "plazavea:101944393": {
+   "price": 10.1,
+   "discount": 15.13,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 10.1
+  },
+  "plazavea:101944396": {
+   "price": 20.9,
+   "discount": 19.92,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 20.9
+  },
+  "plazavea:101944416": {
+   "price": 28.0,
+   "discount": 15.41,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 28.0
+  },
+  "plazavea:101951730": {
+   "price": 84.9,
+   "discount": 21.17,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 84.9
+  },
+  "plazavea:101952066": {
+   "price": 1.9,
+   "discount": 24.0,
+   "first_seen": "2026-12-10T15:59:35+00:00",
+   "notified_at": "2026-12-10T15:59:35+00:00",
+   "best_price": 1.9
+  },
+  "plazavea:101974336": {
+   "price": 8.0,
+   "discount": 19.19,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 8.0
+  },
+  "plazavea:101974337": {
+   "price": 7.0,
+   "discount": 29.29,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 7.0
+  },
+  "plazavea:101974366": {
+   "price": 18.9,
+   "discount": 32.5,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 18.9
+  },
+  "plazavea:101974376": {
+   "price": 12.5,
+   "discount": 20.38,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 12.5
+  },
+  "plazavea:101974377": {
+   "price": 20.4,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 20.4
+  },
+  "plazavea:101980656": {
+   "price": 5.9,
+   "discount": 25.32,
+   "first_seen": "2026-12-10T15:58:06+00:00",
+   "notified_at": "2026-12-10T15:58:06+00:00",
+   "best_price": 5.9
+  },
+  "plazavea:101981302": {
+   "price": 21.2,
+   "discount": 20.0,
+   "first_seen": "2026-12-10T22:26:28+00:00",
+   "notified_at": "2026-12-10T22:26:28+00:00",
+   "best_price": 21.2
+  },
+  "plazavea:101989161": {
+   "price": 12.0,
+   "discount": 16.67,
+   "first_seen": "2026-12-12T04:06:36+00:00",
+   "notified_at": "2026-12-12T04:06:36+00:00",
+   "best_price": 12.0
+  },
+  "plazavea:101989189": {
+   "price": 6.5,
+   "discount": 23.53,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 6.5
+  },
+  "plazavea:101995464": {
+   "price": 1.7,
+   "discount": 15.0,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 1.7
+  },
+  "plazavea:101995474": {
+   "price": 20.9,
+   "discount": 16.06,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 20.9
+  },
+  "plazavea:101995478": {
+   "price": 19.3,
+   "discount": 22.8,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 19.3
+  },
+  "plazavea:101996277": {
+   "price": 22.9,
+   "discount": 15.19,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:102004211": {
+   "price": 8.2,
+   "discount": 16.33,
+   "first_seen": "2026-12-12T04:06:58+00:00",
+   "notified_at": "2026-12-12T04:06:58+00:00",
+   "best_price": 8.2
+  },
+  "plazavea:102004212": {
+   "price": 8.2,
+   "discount": 16.33,
+   "first_seen": "2026-12-12T04:07:07+00:00",
+   "notified_at": "2026-12-12T04:07:07+00:00",
+   "best_price": 8.2
+  },
+  "plazavea:102004343": {
+   "price": 29.9,
+   "discount": 23.14,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 29.9
+  },
+  "plazavea:102004344": {
+   "price": 29.9,
+   "discount": 23.14,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 29.9
+  },
+  "plazavea:102004345": {
+   "price": 4.9,
+   "discount": 25.76,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 4.9
+  },
+  "plazavea:102004347": {
+   "price": 4.9,
+   "discount": 25.76,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 4.9
+  },
+  "plazavea:102008716": {
+   "price": 31.1,
+   "discount": 20.05,
+   "first_seen": "2026-12-10T22:26:10+00:00",
+   "notified_at": "2026-12-10T22:26:10+00:00",
+   "best_price": 31.1
+  },
+  "plazavea:102022798": {
+   "price": 19.9,
+   "discount": 16.74,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:102045746": {
+   "price": 48.9,
+   "discount": 24.65,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 48.9
+  },
+  "plazavea:102045747": {
+   "price": 44.9,
+   "discount": 23.77,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 44.9
+  },
+  "plazavea:102047427": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:102047617": {
+   "price": 26.9,
+   "discount": 35.18,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 26.9
+  },
+  "plazavea:102055506": {
+   "price": 8.6,
+   "discount": 17.31,
+   "first_seen": "2026-12-12T04:06:33+00:00",
+   "notified_at": "2026-12-12T04:06:33+00:00",
+   "best_price": 8.6
+  },
+  "plazavea:102056096": {
+   "price": 44.5,
+   "discount": 21.79,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 44.5
+  },
+  "plazavea:102056253": {
+   "price": 13.9,
+   "discount": 17.75,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 13.9
+  },
+  "plazavea:102056254": {
+   "price": 12.5,
+   "discount": 16.11,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 12.5
+  },
+  "plazavea:102058648": {
+   "price": 15.5,
+   "discount": 28.57,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 15.5
+  },
+  "plazavea:102059152": {
+   "price": 30.9,
+   "discount": 20.57,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 30.9
+  },
+  "plazavea:102071148": {
+   "price": 23.5,
+   "discount": 20.34,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 23.5
+  },
+  "plazavea:102071149": {
+   "price": 5.6,
+   "discount": 30.0,
+   "first_seen": "2026-12-09T20:36:31+00:00",
+   "notified_at": "2026-12-09T20:36:31+00:00",
+   "best_price": 5.6
+  },
+  "plazavea:102071150": {
+   "price": 23.5,
+   "discount": 26.33,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 23.5
+  },
+  "plazavea:102071165": {
+   "price": 4.0,
+   "discount": 27.27,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 4.0
+  },
+  "plazavea:102081979": {
+   "price": 36.9,
+   "discount": 24.69,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 36.9
+  },
+  "plazavea:102081981": {
+   "price": 84.9,
+   "discount": 21.17,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 84.9
+  },
+  "plazavea:102090661": {
+   "price": 14.9,
+   "discount": 21.16,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:102090723": {
+   "price": 2.0,
+   "discount": 37.5,
+   "first_seen": "2026-12-11T08:01:00+00:00",
+   "notified_at": "2026-12-11T08:01:00+00:00",
+   "best_price": 2.0
+  },
+  "plazavea:102090789": {
+   "price": 14.9,
+   "discount": 21.16,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:102090808": {
+   "price": 4.9,
+   "discount": 26.87,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 4.9
+  },
+  "plazavea:102119466": {
+   "price": 50.1,
+   "discount": 15.08,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 50.1
+  },
+  "plazavea:102119468": {
+   "price": 9.9,
+   "discount": 20.8,
+   "first_seen": "2026-12-11T08:02:58+00:00",
+   "notified_at": "2026-12-11T08:02:58+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:102119514": {
+   "price": 15.9,
+   "discount": 20.1,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 15.9
+  },
+  "plazavea:102119515": {
+   "price": 22.5,
+   "discount": 19.64,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 22.5
+  },
+  "plazavea:102148976": {
+   "price": 8.2,
+   "discount": 16.33,
+   "first_seen": "2026-12-12T04:07:03+00:00",
+   "notified_at": "2026-12-12T04:07:03+00:00",
+   "best_price": 8.2
+  },
+  "plazavea:102233009": {
+   "price": 10.0,
+   "discount": 23.66,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 10.0
+  },
+  "plazavea:102233013": {
+   "price": 28.9,
+   "discount": 15.0,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 28.9
+  },
+  "plazavea:102233017": {
+   "price": 3.9,
+   "discount": 37.1,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:102233075": {
+   "price": 34.9,
+   "discount": 30.5,
+   "first_seen": "2026-12-10T01:26:17+00:00",
+   "notified_at": "2026-12-10T01:26:17+00:00",
+   "best_price": 34.9
+  },
+  "plazavea:102241929": {
+   "price": 16.9,
+   "discount": 15.08,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 16.9
+  },
+  "plazavea:102244485": {
+   "price": 44.9,
+   "discount": 24.92,
+   "first_seen": "2026-12-10T22:24:37+00:00",
+   "notified_at": "2026-12-10T22:24:37+00:00",
+   "best_price": 44.9
+  },
+  "plazavea:102306904": {
+   "price": 12.5,
+   "discount": 20.89,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 12.5
+  },
+  "plazavea:102306910": {
+   "price": 9.9,
+   "discount": 44.69,
+   "first_seen": "2026-12-11T08:00:35+00:00",
+   "notified_at": "2026-12-11T08:00:35+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:102320581": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:102320582": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:102323788": {
+   "price": 84.9,
+   "discount": 21.17,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 84.9
+  },
+  "plazavea:102329165": {
+   "price": 51.9,
+   "discount": 24.45,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 51.9
+  },
+  "plazavea:102329166": {
+   "price": 124.9,
+   "discount": 22.61,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 124.9
+  },
+  "plazavea:102329831": {
+   "price": 119.9,
+   "discount": 33.2,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 119.9
+  },
+  "plazavea:102355706": {
+   "price": 19.9,
+   "discount": 18.78,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:102359510": {
+   "price": 20.5,
+   "discount": 30.27,
+   "first_seen": "2026-12-10T22:24:16+00:00",
+   "notified_at": "2026-12-10T22:24:16+00:00",
+   "best_price": 20.5
+  },
+  "plazavea:102396621": {
+   "price": 27.9,
+   "discount": 20.06,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 27.9
+  },
+  "plazavea:102403113": {
+   "price": 1.7,
+   "discount": 22.73,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 1.7
+  },
+  "plazavea:102403117": {
+   "price": 10.8,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 10.8
+  },
+  "plazavea:102403118": {
+   "price": 10.8,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 10.8
+  },
+  "plazavea:102426414": {
+   "price": 19.2,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 19.2
+  },
+  "plazavea:102426417": {
+   "price": 14.9,
+   "discount": 19.46,
+   "first_seen": "2026-12-11T23:16:06+00:00",
+   "notified_at": "2026-12-11T23:16:06+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:102426484": {
+   "price": 11.9,
+   "discount": 20.67,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 11.9
+  },
+  "plazavea:102426495": {
+   "price": 59.9,
+   "discount": 22.01,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 59.9
+  },
+  "plazavea:102426499": {
+   "price": 7.9,
+   "discount": 21.0,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:102426529": {
+   "price": 30.5,
+   "discount": 15.04,
+   "first_seen": "2026-12-11T23:17:54+00:00",
+   "notified_at": "2026-12-11T23:17:54+00:00",
+   "best_price": 30.5
+  },
+  "plazavea:102426560": {
+   "price": 10.9,
+   "discount": 21.58,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:102426569": {
+   "price": 69.9,
+   "discount": 18.63,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 69.9
+  },
+  "plazavea:102436955": {
+   "price": 35.9,
+   "discount": 36.2,
+   "first_seen": "2026-12-09T07:05:34+00:00",
+   "notified_at": "2026-12-09T07:05:34+00:00",
+   "best_price": 35.9
+  },
+  "plazavea:102436994": {
+   "price": 25.5,
+   "discount": 32.0,
+   "first_seen": "2026-12-11T23:15:48+00:00",
+   "notified_at": "2026-12-11T23:15:48+00:00",
+   "best_price": 25.5
+  },
+  "plazavea:102443204": {
+   "price": 6.5,
+   "discount": 16.67,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 6.5
+  },
+  "plazavea:102449000": {
+   "price": 36.9,
+   "discount": 24.69,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 36.9
+  },
+  "plazavea:102457282": {
+   "price": 20.9,
+   "discount": 30.1,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 20.9
+  },
+  "plazavea:102470031": {
+   "price": 6.0,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 6.0
+  },
+  "plazavea:102470032": {
+   "price": 6.0,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 6.0
+  },
+  "plazavea:102472287": {
+   "price": 16.5,
+   "discount": 23.26,
+   "first_seen": "2026-12-11T23:15:34+00:00",
+   "notified_at": "2026-12-11T23:15:34+00:00",
+   "best_price": 16.5
+  },
+  "plazavea:102479545": {
+   "price": 84.9,
+   "discount": 21.17,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 84.9
+  },
+  "plazavea:102479546": {
+   "price": 84.9,
+   "discount": 21.17,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 84.9
+  },
+  "plazavea:102479548": {
+   "price": 84.9,
+   "discount": 21.17,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 84.9
+  },
+  "plazavea:102479549": {
+   "price": 119.9,
+   "discount": 33.2,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 119.9
+  },
+  "plazavea:102503793": {
+   "price": 26.0,
+   "discount": 19.0,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 26.0
+  },
+  "plazavea:1058": {
+   "price": 1.7,
+   "discount": 22.73,
+   "first_seen": "2026-12-10T22:26:17+00:00",
+   "notified_at": "2026-12-10T22:26:17+00:00",
+   "best_price": 1.7
+  },
+  "plazavea:1121": {
+   "price": 8.6,
+   "discount": 18.1,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 8.6
+  },
+  "plazavea:1199": {
+   "price": 12.9,
+   "discount": 20.37,
+   "first_seen": "2026-12-09T07:05:39+00:00",
+   "notified_at": "2026-12-09T07:05:39+00:00",
+   "best_price": 12.9
+  },
+  "plazavea:12054": {
+   "price": 10.9,
+   "discount": 15.5,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:12132": {
+   "price": 16.7,
+   "discount": 20.1,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 16.7
+  },
+  "plazavea:12176": {
+   "price": 12.7,
+   "discount": 20.13,
+   "first_seen": "2026-12-09T20:38:20+00:00",
+   "notified_at": "2026-12-09T20:38:20+00:00",
+   "best_price": 12.7
+  },
+  "plazavea:12385": {
+   "price": 7.6,
+   "discount": 20.0,
+   "first_seen": "2026-12-09T20:38:20+00:00",
+   "notified_at": "2026-12-09T20:38:20+00:00",
+   "best_price": 7.6
+  },
+  "plazavea:12416": {
+   "price": 10.9,
+   "discount": 37.71,
+   "first_seen": "2026-12-09T20:36:07+00:00",
+   "notified_at": "2026-12-09T20:36:07+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:12478": {
+   "price": 11.9,
+   "discount": 20.13,
+   "first_seen": "2026-12-09T20:38:20+00:00",
+   "notified_at": "2026-12-09T20:38:20+00:00",
+   "best_price": 11.9
+  },
+  "plazavea:12480": {
+   "price": 4.8,
+   "discount": 20.0,
+   "first_seen": "2026-12-09T20:38:20+00:00",
+   "notified_at": "2026-12-09T20:38:20+00:00",
+   "best_price": 4.8
+  },
+  "plazavea:12482": {
+   "price": 10.3,
+   "discount": 20.16,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 10.3
+  },
+  "plazavea:12483": {
+   "price": 7.9,
+   "discount": 20.2,
+   "first_seen": "2026-12-09T20:38:20+00:00",
+   "notified_at": "2026-12-09T20:38:20+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:12484": {
+   "price": 8.7,
+   "discount": 20.18,
+   "first_seen": "2026-12-09T20:38:20+00:00",
+   "notified_at": "2026-12-09T20:38:20+00:00",
+   "best_price": 8.7
+  },
+  "plazavea:12485": {
+   "price": 5.2,
+   "discount": 20.0,
+   "first_seen": "2026-12-09T20:38:20+00:00",
+   "notified_at": "2026-12-09T20:38:20+00:00",
+   "best_price": 5.2
+  },
+  "plazavea:1249": {
+   "price": 5.0,
+   "discount": 36.71,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 5.0
+  },
+  "plazavea:1250": {
+   "price": 4.9,
+   "discount": 37.97,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 4.9
+  },
+  "plazavea:1255": {
+   "price": 26.9,
+   "discount": 25.07,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 26.9
+  },
+  "plazavea:12775": {
+   "price": 8.0,
+   "discount": 30.43,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 8.0
+  },
+  "plazavea:1301": {
+   "price": 2.9,
+   "discount": 43.14,
+   "first_seen": "2026-12-11T23:15:30+00:00",
+   "notified_at": "2026-12-11T23:15:30+00:00",
+   "best_price": 2.9
+  },
+  "plazavea:13054": {
+   "price": 10.0,
+   "discount": 24.24,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 10.0
+  },
+  "plazavea:13055": {
+   "price": 8.0,
+   "discount": 21.57,
+   "first_seen": "2026-12-10T15:59:42+00:00",
+   "notified_at": "2026-12-10T15:59:42+00:00",
+   "best_price": 8.0
+  },
+  "plazavea:1317": {
+   "price": 4.6,
+   "discount": 16.36,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 4.6
+  },
+  "plazavea:1318": {
+   "price": 4.6,
+   "discount": 16.36,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 4.6
+  },
+  "plazavea:1321": {
+   "price": 4.7,
+   "discount": 20.34,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 4.7
+  },
+  "plazavea:1322": {
+   "price": 4.6,
+   "discount": 16.36,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 4.6
+  },
+  "plazavea:13658": {
+   "price": 14.6,
+   "discount": 17.1,
+   "first_seen": "2026-12-12T04:06:28+00:00",
+   "notified_at": "2026-12-12T04:06:28+00:00",
+   "best_price": 14.6
+  },
+  "plazavea:13720": {
+   "price": 2.2,
+   "discount": 31.25,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 2.2
+  },
+  "plazavea:13734": {
+   "price": 2.2,
+   "discount": 21.43,
+   "first_seen": "2026-12-11T08:02:58+00:00",
+   "notified_at": "2026-12-11T08:02:58+00:00",
+   "best_price": 2.2
+  },
+  "plazavea:13778": {
+   "price": 8.0,
+   "discount": 21.57,
+   "first_seen": "2026-12-10T15:59:42+00:00",
+   "notified_at": "2026-12-10T15:59:42+00:00",
+   "best_price": 8.0
+  },
+  "plazavea:14081": {
+   "price": 17.5,
+   "discount": 20.09,
+   "first_seen": "2026-12-10T15:59:38+00:00",
+   "notified_at": "2026-12-10T15:59:38+00:00",
+   "best_price": 17.5
+  },
+  "plazavea:14387": {
+   "price": 16.4,
+   "discount": 25.11,
+   "first_seen": "2026-12-09T20:36:34+00:00",
+   "notified_at": "2026-12-09T20:36:34+00:00",
+   "best_price": 16.4
+  },
+  "plazavea:14409": {
+   "price": 4.2,
+   "discount": 15.83,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 4.2
+  },
+  "plazavea:14520": {
+   "price": 15.7,
+   "discount": 24.88,
+   "first_seen": "2026-12-09T20:38:27+00:00",
+   "notified_at": "2026-12-09T20:38:27+00:00",
+   "best_price": 15.7
+  },
+  "plazavea:1454": {
+   "price": 5.0,
+   "discount": 36.71,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 5.0
+  },
+  "plazavea:14569": {
+   "price": 11.49,
+   "discount": 22.89,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 11.49
+  },
+  "plazavea:14570": {
+   "price": 11.49,
+   "discount": 22.89,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 11.49
+  },
+  "plazavea:1466": {
+   "price": 5.5,
+   "discount": 30.38,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 5.5
+  },
+  "plazavea:1527": {
+   "price": 37.9,
+   "discount": 17.61,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 37.9
+  },
+  "plazavea:1548": {
+   "price": 4.6,
+   "discount": 16.36,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 4.6
+  },
+  "plazavea:1616": {
+   "price": 37.9,
+   "discount": 17.43,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 37.9
+  },
+  "plazavea:1676": {
+   "price": 3.2,
+   "discount": 17.95,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 3.2
+  },
+  "plazavea:16813": {
+   "price": 11.79,
+   "discount": 28.55,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 11.79
+  },
+  "plazavea:1714": {
+   "price": 5.0,
+   "discount": 36.71,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 5.0
+  },
+  "plazavea:1849": {
+   "price": 4.6,
+   "discount": 16.36,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 4.6
+  },
+  "plazavea:1850": {
+   "price": 4.2,
+   "discount": 20.75,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 4.2
+  },
+  "plazavea:18520": {
+   "price": 16.9,
+   "discount": 21.4,
+   "first_seen": "2026-12-09T20:36:38+00:00",
+   "notified_at": "2026-12-09T20:36:38+00:00",
+   "best_price": 16.9
+  },
+  "plazavea:1853": {
+   "price": 4.6,
+   "discount": 16.36,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 4.6
+  },
+  "plazavea:18633": {
+   "price": 7.1,
+   "discount": 28.28,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 7.1
+  },
+  "plazavea:19068": {
+   "price": 54.9,
+   "discount": 20.32,
+   "first_seen": "2026-12-11T23:15:38+00:00",
+   "notified_at": "2026-12-11T23:15:38+00:00",
+   "best_price": 49.4
+  },
+  "plazavea:19101": {
+   "price": 54.9,
+   "discount": 20.32,
+   "first_seen": "2026-12-11T23:15:26+00:00",
+   "notified_at": "2026-12-11T23:15:26+00:00",
+   "best_price": 49.9
+  },
+  "plazavea:19188": {
+   "price": 24.7,
+   "discount": 15.12,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 24.7
+  },
+  "plazavea:1938": {
+   "price": 8.9,
+   "discount": 16.04,
+   "first_seen": "2026-12-10T22:26:13+00:00",
+   "notified_at": "2026-12-10T22:26:13+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:20010": {
+   "price": 1.7,
+   "discount": 26.09,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 1.7
+  },
+  "plazavea:20011": {
+   "price": 1.7,
+   "discount": 15.0,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 1.7
+  },
+  "plazavea:20014": {
+   "price": 1.7,
+   "discount": 15.0,
+   "first_seen": "2026-12-12T04:07:29+00:00",
+   "notified_at": "2026-12-12T04:07:29+00:00",
+   "best_price": 1.7
+  },
+  "plazavea:2119": {
+   "price": 10.4,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 10.4
+  },
+  "plazavea:214": {
+   "price": 1.7,
+   "discount": 15.0,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 1.7
+  },
+  "plazavea:2244": {
+   "price": 16.9,
+   "discount": 15.08,
+   "first_seen": "2026-12-11T23:17:54+00:00",
+   "notified_at": "2026-12-11T23:17:54+00:00",
+   "best_price": 16.9
+  },
+  "plazavea:22721": {
+   "price": 23.1,
+   "discount": 20.07,
+   "first_seen": "2026-12-10T15:59:38+00:00",
+   "notified_at": "2026-12-10T15:59:38+00:00",
+   "best_price": 23.1
+  },
+  "plazavea:2276": {
+   "price": 7.9,
+   "discount": 24.04,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:23074": {
+   "price": 49.9,
+   "discount": 23.11,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 49.9
+  },
+  "plazavea:23083": {
+   "price": 49.9,
+   "discount": 23.11,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 49.9
+  },
+  "plazavea:23491": {
+   "price": 11.79,
+   "discount": 28.55,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 11.79
+  },
+  "plazavea:23872": {
+   "price": 14.9,
+   "discount": 27.32,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:24910": {
+   "price": 29.9,
+   "discount": 23.33,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 29.9
+  },
+  "plazavea:24995": {
+   "price": 9.9,
+   "discount": 33.56,
+   "first_seen": "2026-12-10T15:57:26+00:00",
+   "notified_at": "2026-12-10T15:57:26+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:25031": {
+   "price": 18.3,
+   "discount": 20.09,
+   "first_seen": "2026-12-11T23:17:40+00:00",
+   "notified_at": "2026-12-11T23:17:40+00:00",
+   "best_price": 18.3
+  },
+  "plazavea:2508": {
+   "price": 9.9,
+   "discount": 17.5,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:2529": {
+   "price": 13.9,
+   "discount": 18.24,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 13.9
+  },
+  "plazavea:25592": {
+   "price": 19.9,
+   "discount": 20.08,
+   "first_seen": "2026-12-10T15:59:42+00:00",
+   "notified_at": "2026-12-10T15:59:42+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:25605": {
+   "price": 8.0,
+   "discount": 30.43,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 8.0
+  },
+  "plazavea:25608": {
+   "price": 6.9,
+   "discount": 30.3,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 6.9
+  },
+  "plazavea:25614": {
+   "price": 7.2,
+   "discount": 30.77,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:25623": {
+   "price": 7.6,
+   "discount": 30.28,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 7.6
+  },
+  "plazavea:25882": {
+   "price": 4.9,
+   "discount": 18.33,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 4.9
+  },
+  "plazavea:25988": {
+   "price": 10.5,
+   "discount": 24.46,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 10.5
+  },
+  "plazavea:2651": {
+   "price": 8.9,
+   "discount": 18.35,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:26631": {
+   "price": 14.9,
+   "discount": 40.4,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:26732": {
+   "price": 9.7,
+   "discount": 30.22,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 9.7
+  },
+  "plazavea:26904": {
+   "price": 15.5,
+   "discount": 24.02,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 15.5
+  },
+  "plazavea:27000": {
+   "price": 29.9,
+   "discount": 25.06,
+   "first_seen": "2026-12-10T22:24:23+00:00",
+   "notified_at": "2026-12-10T22:24:23+00:00",
+   "best_price": 29.9
+  },
+  "plazavea:28075": {
+   "price": 10.5,
+   "discount": 24.46,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 10.5
+  },
+  "plazavea:2820": {
+   "price": 5.5,
+   "discount": 30.38,
+   "first_seen": "2026-12-09T20:36:10+00:00",
+   "notified_at": "2026-12-09T20:36:10+00:00",
+   "best_price": 5.5
+  },
+  "plazavea:28308": {
+   "price": 21.9,
+   "discount": 18.59,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 21.9
+  },
+  "plazavea:28327": {
+   "price": 12.79,
+   "discount": 19.56,
+   "first_seen": "2026-12-10T15:59:35+00:00",
+   "notified_at": "2026-12-10T15:59:35+00:00",
+   "best_price": 12.79
+  },
+  "plazavea:28941": {
+   "price": 7.0,
+   "discount": 30.0,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 7.0
+  },
+  "plazavea:2903": {
+   "price": 17.2,
+   "discount": 19.63,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 17.2
+  },
+  "plazavea:2916": {
+   "price": 16.5,
+   "discount": 25.0,
+   "first_seen": "2026-12-11T08:02:58+00:00",
+   "notified_at": "2026-12-11T08:02:58+00:00",
+   "best_price": 16.5
+  },
+  "plazavea:2929": {
+   "price": 16.9,
+   "discount": 19.14,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 16.9
+  },
+  "plazavea:2930": {
+   "price": 16.9,
+   "discount": 19.14,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 16.9
+  },
+  "plazavea:29414": {
+   "price": 7.5,
+   "discount": 15.73,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 7.5
+  },
+  "plazavea:2942": {
+   "price": 2.1,
+   "discount": 27.59,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 2.1
+  },
+  "plazavea:3056": {
+   "price": 9.9,
+   "discount": 54.15,
+   "first_seen": "2026-12-09T20:36:03+00:00",
+   "notified_at": "2026-12-09T20:36:03+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:30789": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:30803": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:01:04+00:00",
+   "notified_at": "2026-12-11T08:01:04+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:30804": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:30808": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:31135": {
+   "price": 10.9,
+   "discount": 24.83,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:3115": {
+   "price": 16.5,
+   "discount": 25.0,
+   "first_seen": "2026-12-11T08:02:58+00:00",
+   "notified_at": "2026-12-11T08:02:58+00:00",
+   "best_price": 16.5
+  },
+  "plazavea:31181": {
+   "price": 18.0,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 18.0
+  },
+  "plazavea:31238": {
+   "price": 18.0,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:18:07+00:00",
+   "notified_at": "2026-12-11T23:18:07+00:00",
+   "best_price": 18.0
+  },
+  "plazavea:3125": {
+   "price": 5.1,
+   "discount": 26.09,
+   "first_seen": "2026-12-11T23:15:23+00:00",
+   "notified_at": "2026-12-11T23:15:23+00:00",
+   "best_price": 5.1
+  },
+  "plazavea:3159": {
+   "price": 11.6,
+   "discount": 27.5,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 11.6
+  },
+  "plazavea:3166": {
+   "price": 3.4,
+   "discount": 15.0,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 3.4
+  },
+  "plazavea:3175": {
+   "price": 3.9,
+   "discount": 15.22,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:32001": {
+   "price": 10.3,
+   "discount": 20.16,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 10.3
+  },
+  "plazavea:32039": {
+   "price": 18.0,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 18.0
+  },
+  "plazavea:3222": {
+   "price": 7.2,
+   "discount": 25.77,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:324": {
+   "price": 1.7,
+   "discount": 15.0,
+   "first_seen": "2026-12-12T04:07:29+00:00",
+   "notified_at": "2026-12-12T04:07:29+00:00",
+   "best_price": 1.7
+  },
+  "plazavea:3245": {
+   "price": 8.1,
+   "discount": 22.12,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 8.1
+  },
+  "plazavea:325": {
+   "price": 1.7,
+   "discount": 15.0,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 1.7
+  },
+  "plazavea:329": {
+   "price": 12.9,
+   "discount": 23.67,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 12.9
+  },
+  "plazavea:330": {
+   "price": 12.9,
+   "discount": 23.67,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 12.9
+  },
+  "plazavea:3389": {
+   "price": 10.1,
+   "discount": 30.34,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 10.1
+  },
+  "plazavea:340": {
+   "price": 2.7,
+   "discount": 18.18,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 2.7
+  },
+  "plazavea:342": {
+   "price": 13.9,
+   "discount": 15.76,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 13.9
+  },
+  "plazavea:3434": {
+   "price": 10.1,
+   "discount": 27.86,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 10.1
+  },
+  "plazavea:3448": {
+   "price": 16.5,
+   "discount": 25.0,
+   "first_seen": "2026-12-11T08:02:58+00:00",
+   "notified_at": "2026-12-11T08:02:58+00:00",
+   "best_price": 16.5
+  },
+  "plazavea:3499": {
+   "price": 4.8,
+   "discount": 33.33,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 4.8
+  },
+  "plazavea:3500": {
+   "price": 2.1,
+   "discount": 27.59,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 2.1
+  },
+  "plazavea:3571": {
+   "price": 16.5,
+   "discount": 25.0,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 16.5
+  },
+  "plazavea:3621": {
+   "price": 14.7,
+   "discount": 16.0,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 14.7
+  },
+  "plazavea:3640": {
+   "price": 11.9,
+   "discount": 27.88,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 11.9
+  },
+  "plazavea:3670": {
+   "price": 8.1,
+   "discount": 22.86,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 8.1
+  },
+  "plazavea:3711": {
+   "price": 5.3,
+   "discount": 20.9,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 5.3
+  },
+  "plazavea:3757": {
+   "price": 3.9,
+   "discount": 15.22,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:3826": {
+   "price": 10.9,
+   "discount": 26.85,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:3847": {
+   "price": 15.4,
+   "discount": 18.52,
+   "first_seen": "2026-12-09T20:38:30+00:00",
+   "notified_at": "2026-12-09T20:38:30+00:00",
+   "best_price": 15.4
+  },
+  "plazavea:3868": {
+   "price": 12.2,
+   "discount": 30.29,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 12.2
+  },
+  "plazavea:4004": {
+   "price": 15.9,
+   "discount": 27.36,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 15.9
+  },
+  "plazavea:4013": {
+   "price": 23.2,
+   "discount": 31.76,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 23.2
+  },
+  "plazavea:40757": {
+   "price": 4.5,
+   "discount": 26.23,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 4.5
+  },
+  "plazavea:40790": {
+   "price": 4.5,
+   "discount": 26.23,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 4.5
+  },
+  "plazavea:4125": {
+   "price": 32.5,
+   "discount": 16.45,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 32.5
+  },
+  "plazavea:41705": {
+   "price": 8.0,
+   "discount": 32.2,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 8.0
+  },
+  "plazavea:41823": {
+   "price": 13.9,
+   "discount": 35.05,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 13.9
+  },
+  "plazavea:4202": {
+   "price": 17.2,
+   "discount": 17.31,
+   "first_seen": "2026-12-10T22:26:32+00:00",
+   "notified_at": "2026-12-10T22:26:32+00:00",
+   "best_price": 17.2
+  },
+  "plazavea:42694": {
+   "price": 29.5,
+   "discount": 20.05,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 29.5
+  },
+  "plazavea:42893": {
+   "price": 29.5,
+   "discount": 20.05,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 29.5
+  },
+  "plazavea:43268": {
+   "price": 7.5,
+   "discount": 15.73,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 7.5
+  },
+  "plazavea:43681": {
+   "price": 5.0,
+   "discount": 27.54,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 5.0
+  },
+  "plazavea:43690": {
+   "price": 10.0,
+   "discount": 32.89,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 10.0
+  },
+  "plazavea:43702": {
+   "price": 4.9,
+   "discount": 37.97,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 4.9
+  },
+  "plazavea:43723": {
+   "price": 4.0,
+   "discount": 32.2,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 4.0
+  },
+  "plazavea:43725": {
+   "price": 5.0,
+   "discount": 35.9,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 5.0
+  },
+  "plazavea:43737": {
+   "price": 7.5,
+   "discount": 15.73,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 7.5
+  },
+  "plazavea:43751": {
+   "price": 10.0,
+   "discount": 32.43,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 10.0
+  },
+  "plazavea:4455": {
+   "price": 10.9,
+   "discount": 17.42,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:4499": {
+   "price": 9.8,
+   "discount": 15.52,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 9.8
+  },
+  "plazavea:45574": {
+   "price": 1.9,
+   "discount": 67.8,
+   "first_seen": "2026-12-11T08:00:12+00:00",
+   "notified_at": "2026-12-11T08:00:12+00:00",
+   "best_price": 1.9
+  },
+  "plazavea:4573": {
+   "price": 4.8,
+   "discount": 15.79,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 4.8
+  },
+  "plazavea:46049": {
+   "price": 31.9,
+   "discount": 20.05,
+   "first_seen": "2026-12-10T22:26:21+00:00",
+   "notified_at": "2026-12-10T22:26:21+00:00",
+   "best_price": 31.9
+  },
+  "plazavea:46130": {
+   "price": 7.9,
+   "discount": 20.2,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:46386": {
+   "price": 5.9,
+   "discount": 35.87,
+   "first_seen": "2026-12-11T08:00:23+00:00",
+   "notified_at": "2026-12-11T08:00:23+00:00",
+   "best_price": 5.9
+  },
+  "plazavea:4841": {
+   "price": 1.4,
+   "discount": 29.65,
+   "first_seen": "2026-12-10T15:57:29+00:00",
+   "notified_at": "2026-12-10T15:57:29+00:00",
+   "best_price": 1.4
+  },
+  "plazavea:48541": {
+   "price": 4.3,
+   "discount": 27.12,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 4.3
+  },
+  "plazavea:48579": {
+   "price": 10.9,
+   "discount": 29.68,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:48621": {
+   "price": 4.3,
+   "discount": 18.87,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 4.3
+  },
+  "plazavea:48623": {
+   "price": 9.9,
+   "discount": 31.72,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:48625": {
+   "price": 9.6,
+   "discount": 23.2,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 9.6
+  },
+  "plazavea:49043": {
+   "price": 11.49,
+   "discount": 22.89,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 11.49
+  },
+  "plazavea:49132": {
+   "price": 34.5,
+   "discount": 15.23,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 34.5
+  },
+  "plazavea:49289": {
+   "price": 21.9,
+   "discount": 24.22,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 21.9
+  },
+  "plazavea:49304": {
+   "price": 27.9,
+   "discount": 15.2,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 27.9
+  },
+  "plazavea:49310": {
+   "price": 27.9,
+   "discount": 15.2,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 27.9
+  },
+  "plazavea:49459": {
+   "price": 7.6,
+   "discount": 17.39,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 7.6
+  },
+  "plazavea:49533": {
+   "price": 5.0,
+   "discount": 25.37,
+   "first_seen": "2026-12-10T15:59:31+00:00",
+   "notified_at": "2026-12-10T15:59:31+00:00",
+   "best_price": 5.0
+  },
+  "plazavea:49580": {
+   "price": 7.6,
+   "discount": 17.39,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 7.6
+  },
+  "plazavea:49839": {
+   "price": 13.89,
+   "discount": 30.2,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 13.89
+  },
+  "plazavea:50729": {
+   "price": 27.9,
+   "discount": 15.2,
+   "first_seen": "2026-12-11T23:18:01+00:00",
+   "notified_at": "2026-12-11T23:18:01+00:00",
+   "best_price": 27.9
+  },
+  "plazavea:50988": {
+   "price": 44.6,
+   "discount": 27.95,
+   "first_seen": "2026-12-11T08:00:26+00:00",
+   "notified_at": "2026-12-11T08:00:26+00:00",
+   "best_price": 44.6
+  },
+  "plazavea:50997": {
+   "price": 44.9,
+   "discount": 27.46,
+   "first_seen": "2026-12-11T08:00:50+00:00",
+   "notified_at": "2026-12-11T08:00:50+00:00",
+   "best_price": 44.9
+  },
+  "plazavea:510": {
+   "price": 7.9,
+   "discount": 27.52,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:5166": {
+   "price": 5.9,
+   "discount": 22.37,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 5.9
+  },
+  "plazavea:52583": {
+   "price": 19.9,
+   "discount": 21.96,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:52768": {
+   "price": 10.9,
+   "discount": 35.5,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:53130": {
+   "price": 15.9,
+   "discount": 20.1,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 15.9
+  },
+  "plazavea:53133": {
+   "price": 14.9,
+   "discount": 25.13,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:54218": {
+   "price": 3.0,
+   "discount": 30.23,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 3.0
+  },
+  "plazavea:54219": {
+   "price": 2.7,
+   "discount": 30.77,
+   "first_seen": "2026-12-09T20:36:27+00:00",
+   "notified_at": "2026-12-09T20:36:27+00:00",
+   "best_price": 2.7
+  },
+  "plazavea:5552": {
+   "price": 1.4,
+   "discount": 29.65,
+   "first_seen": "2026-12-10T15:57:48+00:00",
+   "notified_at": "2026-12-10T15:57:48+00:00",
+   "best_price": 1.4
+  },
+  "plazavea:5578": {
+   "price": 13.9,
+   "discount": 15.71,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 13.9
+  },
+  "plazavea:573": {
+   "price": 19.2,
+   "discount": 15.04,
+   "first_seen": "2026-12-11T23:17:54+00:00",
+   "notified_at": "2026-12-11T23:17:54+00:00",
+   "best_price": 19.2
+  },
+  "plazavea:5734": {
+   "price": 12.9,
+   "discount": 35.3,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 12.9
+  },
+  "plazavea:57958": {
+   "price": 17.5,
+   "discount": 18.22,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 17.5
+  },
+  "plazavea:58043": {
+   "price": 18.09,
+   "discount": 23.99,
+   "first_seen": "2026-12-11T08:02:58+00:00",
+   "notified_at": "2026-12-11T08:02:58+00:00",
+   "best_price": 18.09
+  },
+  "plazavea:58044": {
+   "price": 7.2,
+   "discount": 25.77,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:60412": {
+   "price": 11.9,
+   "discount": 20.13,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 11.9
+  },
+  "plazavea:60416": {
+   "price": 16.7,
+   "discount": 20.1,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 16.7
+  },
+  "plazavea:60897": {
+   "price": 27.9,
+   "discount": 24.39,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 27.9
+  },
+  "plazavea:60904": {
+   "price": 27.9,
+   "discount": 24.39,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 27.9
+  },
+  "plazavea:60914": {
+   "price": 37.9,
+   "discount": 18.49,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 37.9
+  },
+  "plazavea:673": {
+   "price": 10.3,
+   "discount": 23.13,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 10.3
+  },
+  "plazavea:72491": {
+   "price": 6.0,
+   "discount": 32.58,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 6.0
+  },
+  "plazavea:73052": {
+   "price": 9.9,
+   "discount": 23.26,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:7307": {
+   "price": 35.9,
+   "discount": 26.58,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 35.9
+  },
+  "plazavea:73552": {
+   "price": 17.5,
+   "discount": 18.22,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 17.5
+  },
+  "plazavea:7378": {
+   "price": 15.8,
+   "discount": 22.93,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 15.8
+  },
+  "plazavea:74063": {
+   "price": 18.0,
+   "discount": 20.0,
+   "first_seen": "2026-12-10T15:59:38+00:00",
+   "notified_at": "2026-12-10T15:59:38+00:00",
+   "best_price": 18.0
+  },
+  "plazavea:74203": {
+   "price": 26.3,
+   "discount": 20.06,
+   "first_seen": "2026-12-10T15:59:38+00:00",
+   "notified_at": "2026-12-10T15:59:38+00:00",
+   "best_price": 26.3
+  },
+  "plazavea:752": {
+   "price": 6.8,
+   "discount": 23.6,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 6.8
+  },
+  "plazavea:753": {
+   "price": 6.8,
+   "discount": 23.6,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 6.8
+  },
+  "plazavea:7538": {
+   "price": 18.0,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 18.0
+  },
+  "plazavea:7573": {
+   "price": 8.0,
+   "discount": 21.57,
+   "first_seen": "2026-12-10T15:59:42+00:00",
+   "notified_at": "2026-12-10T15:59:42+00:00",
+   "best_price": 8.0
+  },
+  "plazavea:768": {
+   "price": 45.9,
+   "discount": 22.07,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 45.9
+  },
+  "plazavea:7699": {
+   "price": 6.0,
+   "discount": 21.05,
+   "first_seen": "2026-12-10T15:59:42+00:00",
+   "notified_at": "2026-12-10T15:59:42+00:00",
+   "best_price": 6.0
+  },
+  "plazavea:77": {
+   "price": 9.9,
+   "discount": 29.29,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:77218": {
+   "price": 24.9,
+   "discount": 30.64,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:77257": {
+   "price": 54.9,
+   "discount": 21.46,
+   "first_seen": "2026-12-10T15:59:24+00:00",
+   "notified_at": "2026-12-10T15:59:24+00:00",
+   "best_price": 54.9
+  },
+  "plazavea:77263": {
+   "price": 24.9,
+   "discount": 28.65,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 24.9
+  },
+  "plazavea:77265": {
+   "price": 33.9,
+   "discount": 15.04,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 33.9
+  },
+  "plazavea:77690": {
+   "price": 14.5,
+   "discount": 23.68,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 14.5
+  },
+  "plazavea:77691": {
+   "price": 14.5,
+   "discount": 23.68,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 14.5
+  },
+  "plazavea:77998": {
+   "price": 30.9,
+   "discount": 27.97,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 30.9
+  },
+  "plazavea:78": {
+   "price": 9.9,
+   "discount": 29.29,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:78002": {
+   "price": 30.9,
+   "discount": 27.97,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 30.9
+  },
+  "plazavea:78009": {
+   "price": 30.9,
+   "discount": 27.97,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 30.9
+  },
+  "plazavea:7938": {
+   "price": 35.0,
+   "discount": 20.27,
+   "first_seen": "2026-12-09T07:05:44+00:00",
+   "notified_at": "2026-12-09T07:05:44+00:00",
+   "best_price": 35.0
+  },
+  "plazavea:79572": {
+   "price": 10.9,
+   "discount": 23.24,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 10.9
+  },
+  "plazavea:79622": {
+   "price": 7.2,
+   "discount": 25.77,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 7.2
+  },
+  "plazavea:79946": {
+   "price": 17.5,
+   "discount": 22.22,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 17.5
+  },
+  "plazavea:8006": {
+   "price": 10.3,
+   "discount": 20.16,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 10.3
+  },
+  "plazavea:8114": {
+   "price": 11.9,
+   "discount": 25.16,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 11.9
+  },
+  "plazavea:8119": {
+   "price": 10.0,
+   "discount": 24.24,
+   "first_seen": "2026-12-09T20:38:20+00:00",
+   "notified_at": "2026-12-09T20:38:20+00:00",
+   "best_price": 10.0
+  },
+  "plazavea:83212": {
+   "price": 7.5,
+   "discount": 22.68,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 7.5
+  },
+  "plazavea:83220": {
+   "price": 22.0,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:18:07+00:00",
+   "notified_at": "2026-12-11T23:18:07+00:00",
+   "best_price": 22.0
+  },
+  "plazavea:83226": {
+   "price": 17.2,
+   "discount": 20.0,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 17.2
+  },
+  "plazavea:83230": {
+   "price": 41.5,
+   "discount": 20.04,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 41.5
+  },
+  "plazavea:835": {
+   "price": 28.3,
+   "discount": 16.52,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 28.3
+  },
+  "plazavea:882": {
+   "price": 10.2,
+   "discount": 26.62,
+   "first_seen": "2026-12-11T08:03:05+00:00",
+   "notified_at": "2026-12-11T08:03:05+00:00",
+   "best_price": 10.2
+  },
+  "plazavea:89": {
+   "price": 2.7,
+   "discount": 18.18,
+   "first_seen": "2026-12-09T20:38:13+00:00",
+   "notified_at": "2026-12-09T20:38:13+00:00",
+   "best_price": 2.7
+  },
+  "plazavea:90": {
+   "price": 2.7,
+   "discount": 18.18,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 2.7
+  },
+  "plazavea:901": {
+   "price": 5.5,
+   "discount": 20.29,
+   "first_seen": "2026-12-11T23:17:43+00:00",
+   "notified_at": "2026-12-11T23:17:43+00:00",
+   "best_price": 5.5
+  },
+  "plazavea:91720": {
+   "price": 2.5,
+   "discount": 28.57,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 2.5
+  },
+  "plazavea:91721": {
+   "price": 3.9,
+   "discount": 29.09,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 3.9
+  },
+  "plazavea:933": {
+   "price": 34.4,
+   "discount": 24.89,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 34.4
+  },
+  "plazavea:9442": {
+   "price": 16.9,
+   "discount": 34.75,
+   "first_seen": "2026-12-11T08:00:42+00:00",
+   "notified_at": "2026-12-11T08:00:42+00:00",
+   "best_price": 16.9
+  },
+  "plazavea:961": {
+   "price": 61.6,
+   "discount": 15.85,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 61.6
+  },
+  "plazavea:962": {
+   "price": 7.9,
+   "discount": 23.3,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:9653": {
+   "price": 19.7,
+   "discount": 20.88,
+   "first_seen": "2026-12-11T08:03:23+00:00",
+   "notified_at": "2026-12-11T08:03:23+00:00",
+   "best_price": 19.7
+  },
+  "plazavea:966": {
+   "price": 19.9,
+   "discount": 16.74,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 19.9
+  },
+  "plazavea:9729": {
+   "price": 11.5,
+   "discount": 25.81,
+   "first_seen": "2026-12-11T08:03:12+00:00",
+   "notified_at": "2026-12-11T08:03:12+00:00",
+   "best_price": 11.5
+  },
+  "plazavea:9731": {
+   "price": 34.9,
+   "discount": 23.97,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 34.9
+  },
+  "plazavea:987": {
+   "price": 3.2,
+   "discount": 17.95,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 3.2
+  },
+  "plazavea:996": {
+   "price": 30.9,
+   "discount": 24.45,
+   "first_seen": "2026-12-10T22:26:05+00:00",
+   "notified_at": "2026-12-10T22:26:05+00:00",
+   "best_price": 30.9
+  },
+  "plazavea:99925984": {
+   "price": 15.5,
+   "discount": 17.07,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 15.5
+  },
+  "plazavea:99928295": {
+   "price": 15.9,
+   "discount": 20.1,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 15.9
+  },
+  "plazavea:99928296": {
+   "price": 14.9,
+   "discount": 25.13,
+   "first_seen": "2026-12-09T20:38:23+00:00",
+   "notified_at": "2026-12-09T20:38:23+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:99930577": {
+   "price": 7.9,
+   "discount": 28.18,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:99930578": {
+   "price": 17.9,
+   "discount": 18.64,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 17.9
+  },
+  "plazavea:99930594": {
+   "price": 17.5,
+   "discount": 23.58,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 17.5
+  },
+  "plazavea:99930596": {
+   "price": 11.5,
+   "discount": 27.67,
+   "first_seen": "2026-12-09T20:38:10+00:00",
+   "notified_at": "2026-12-09T20:38:10+00:00",
+   "best_price": 11.5
+  },
+  "plazavea:99930599": {
+   "price": 14.9,
+   "discount": 23.59,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:99930627": {
+   "price": 5.3,
+   "discount": 22.06,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 5.3
+  },
+  "plazavea:99930628": {
+   "price": 5.3,
+   "discount": 22.06,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 5.3
+  },
+  "plazavea:99939743": {
+   "price": 14.9,
+   "discount": 15.77,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:99940803": {
+   "price": 14.9,
+   "discount": 25.13,
+   "first_seen": "2026-12-11T08:03:19+00:00",
+   "notified_at": "2026-12-11T08:03:19+00:00",
+   "best_price": 14.9
+  },
+  "plazavea:99941066": {
+   "price": 11.4,
+   "discount": 21.38,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 11.4
+  },
+  "plazavea:99942898": {
+   "price": 18.9,
+   "discount": 20.92,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 18.9
+  },
+  "plazavea:99942907": {
+   "price": 18.2,
+   "discount": 16.89,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 18.2
+  },
+  "plazavea:99944085": {
+   "price": 35.0,
+   "discount": 20.27,
+   "first_seen": "2026-12-11T23:18:04+00:00",
+   "notified_at": "2026-12-11T23:18:04+00:00",
+   "best_price": 35.0
+  },
+  "plazavea:99946070": {
+   "price": 9.9,
+   "discount": 29.29,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 9.9
+  },
+  "plazavea:99947816": {
+   "price": 4.1,
+   "discount": 30.51,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 4.1
+  },
+  "plazavea:99947823": {
+   "price": 7.6,
+   "discount": 30.28,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 7.6
+  },
+  "plazavea:99947825": {
+   "price": 5.3,
+   "discount": 29.33,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 5.3
+  },
+  "plazavea:99947826": {
+   "price": 4.1,
+   "discount": 30.51,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 4.1
+  },
+  "plazavea:99947828": {
+   "price": 6.2,
+   "discount": 30.34,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 6.2
+  },
+  "plazavea:99947830": {
+   "price": 6.7,
+   "discount": 29.47,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 6.7
+  },
+  "plazavea:99947832": {
+   "price": 8.8,
+   "discount": 29.6,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 8.8
+  },
+  "plazavea:99947835": {
+   "price": 6.7,
+   "discount": 29.47,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 6.7
+  },
+  "plazavea:99947837": {
+   "price": 5.3,
+   "discount": 29.33,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 5.3
+  },
+  "plazavea:99947843": {
+   "price": 4.1,
+   "discount": 30.51,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 4.1
+  },
+  "plazavea:99947844": {
+   "price": 13.0,
+   "discount": 29.73,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 13.0
+  },
+  "plazavea:99947916": {
+   "price": 6.7,
+   "discount": 29.47,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 6.7
+  },
+  "plazavea:99947923": {
+   "price": 4.1,
+   "discount": 30.51,
+   "first_seen": "2026-12-09T20:36:48+00:00",
+   "notified_at": "2026-12-09T20:36:48+00:00",
+   "best_price": 4.1
+  },
+  "plazavea:99948223": {
+   "price": 7.6,
+   "discount": 30.28,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 7.6
+  },
+  "plazavea:99948225": {
+   "price": 18.1,
+   "discount": 30.12,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 18.1
+  },
+  "plazavea:99948228": {
+   "price": 6.7,
+   "discount": 29.47,
+   "first_seen": "2026-12-09T20:38:17+00:00",
+   "notified_at": "2026-12-09T20:38:17+00:00",
+   "best_price": 6.7
+  },
+  "plazavea:99950029": {
+   "price": 8.9,
+   "discount": 19.09,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 8.9
+  },
+  "plazavea:99950030": {
+   "price": 7.4,
+   "discount": 16.85,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 7.4
+  },
+  "plazavea:99950031": {
+   "price": 8.2,
+   "discount": 18.0,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 8.2
+  },
+  "plazavea:99950034": {
+   "price": 6.9,
+   "discount": 18.82,
+   "first_seen": "2026-12-11T23:17:47+00:00",
+   "notified_at": "2026-12-11T23:17:47+00:00",
+   "best_price": 6.9
+  },
+  "plazavea:99950063": {
+   "price": 12.79,
+   "discount": 19.56,
+   "first_seen": "2026-12-10T15:59:35+00:00",
+   "notified_at": "2026-12-10T15:59:35+00:00",
+   "best_price": 12.79
+  },
+  "plazavea:99959664": {
+   "price": 22.9,
+   "discount": 23.41,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:99959668": {
+   "price": 22.9,
+   "discount": 23.41,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:99959670": {
+   "price": 22.9,
+   "discount": 23.41,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:99959688": {
+   "price": 22.9,
+   "discount": 23.41,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:99959689": {
+   "price": 22.9,
+   "discount": 23.41,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:99959690": {
+   "price": 22.9,
+   "discount": 23.41,
+   "first_seen": "2026-12-11T08:03:16+00:00",
+   "notified_at": "2026-12-11T08:03:16+00:00",
+   "best_price": 22.9
+  },
+  "plazavea:99960450": {
+   "price": 16.9,
+   "discount": 21.4,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 16.9
+  },
+  "plazavea:99960451": {
+   "price": 16.5,
+   "discount": 23.26,
+   "first_seen": "2026-12-11T08:03:09+00:00",
+   "notified_at": "2026-12-11T08:03:09+00:00",
+   "best_price": 16.5
+  },
+  "plazavea:99964254": {
+   "price": 7.9,
+   "discount": 31.9,
+   "first_seen": "2026-12-10T15:59:28+00:00",
+   "notified_at": "2026-12-10T15:59:28+00:00",
+   "best_price": 7.9
+  },
+  "plazavea:99964256": {
+   "price": 13.2,
+   "discount": 30.16,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 13.2
+  },
+  "plazavea:99964258": {
+   "price": 6.6,
+   "discount": 30.53,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 6.6
+  },
+  "plazavea:99964378": {
+   "price": 13.9,
+   "discount": 20.57,
+   "first_seen": "2026-12-09T20:38:03+00:00",
+   "notified_at": "2026-12-09T20:38:03+00:00",
+   "best_price": 13.9
+  },
+  "plazavea:99968542": {
+   "price": 18.5,
+   "discount": 39.94,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 18.5
+  },
+  "plazavea:99968580": {
+   "price": 10.0,
+   "discount": 32.89,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 10.0
+  },
+  "plazavea:99970292": {
+   "price": 16.7,
+   "discount": 20.1,
+   "first_seen": "2026-12-11T23:17:57+00:00",
+   "notified_at": "2026-12-11T23:17:57+00:00",
+   "best_price": 16.7
+  },
+  "plazavea:99970293": {
+   "price": 14.6,
+   "discount": 30.14,
+   "first_seen": "2026-12-11T08:02:55+00:00",
+   "notified_at": "2026-12-11T08:02:55+00:00",
+   "best_price": 14.6
+  },
+  "plazavea:99971152": {
+   "price": 13.9,
+   "discount": 17.75,
+   "first_seen": "2026-12-11T23:18:11+00:00",
+   "notified_at": "2026-12-11T23:18:11+00:00",
+   "best_price": 13.9
+  },
+  "plazavea:99978544": {
+   "price": 9.5,
+   "discount": 15.93,
+   "first_seen": "2026-12-11T23:17:50+00:00",
+   "notified_at": "2026-12-11T23:17:50+00:00",
+   "best_price": 9.5
+  },
+  "plazavea:99986878": {
+   "price": 6.0,
+   "discount": 29.41,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 6.0
+  },
+  "plazavea:99986880": {
+   "price": 6.0,
+   "discount": 29.41,
+   "first_seen": "2026-12-09T20:38:06+00:00",
+   "notified_at": "2026-12-09T20:38:06+00:00",
+   "best_price": 6.0
+  },
+  "plazavea:99990400": {
+   "price": 6.5,
+   "discount": 30.85,
+   "first_seen": "2026-12-11T08:03:02+00:00",
+   "notified_at": "2026-12-11T08:03:02+00:00",
+   "best_price": 6.5
+  }
+ }
+}
